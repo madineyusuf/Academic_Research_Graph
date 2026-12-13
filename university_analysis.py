@@ -1,5 +1,5 @@
 """Üniversite odaklı analizler, nadir alanlar ve danışman önerisi modülü."""
-
+import networkx as nx
 from itertools import combinations
 
 from academic_algorithms import jaccard_similarity
@@ -121,6 +121,59 @@ def recommend_advisors(academics, interests, university=None, limit=5):
     return scores if limit is None else scores[:limit]
 
 
+def detect_research_communities(academics, min_similarity=0.1, min_size=3):
+    """Akademisyenler arasında araştırma topluluklarını tespit eder."""
+    from academic_algorithms import build_academic_similarity_graph
+    from visualization import to_networkx
+
+    sim_graph = build_academic_similarity_graph(academics, minimum_similarity=min_similarity)
+    nx_graph = to_networkx(sim_graph)
+    if nx_graph.number_of_edges() == 0:
+        return []
+
+    uni_map = {str(a["name"]).strip(): get_university(a) for a in academics}
+    country_map = {
+        str(a["name"]).strip(): str(a.get("country", "")).strip()
+        for a in academics
+    }
+
+    communities = nx.community.greedy_modularity_communities(nx_graph, weight="weight")
+    results = []
+
+    for idx, members in enumerate(communities, start=1):
+        if len(members) < min_size:
+            continue
+
+        member_list = sorted(members)
+        universities = sorted({uni_map.get(m, "") for m in member_list if uni_map.get(m)})
+        countries = sorted({country_map.get(m, "") for m in member_list if country_map.get(m)})
+
+        field_counts = {}
+        for acad in academics:
+            if str(acad["name"]).strip() in members:
+                for f in clean_fields(acad):
+                    field_counts[f] = field_counts.get(f, 0) + 1
+
+        top_fields = [
+            f for f, _ in sorted(field_counts.items(), key=lambda x: (-x[1], x[0]))[:3]
+        ]
+
+        results.append(
+            {
+                "community_id": idx,
+                "size": len(member_list),
+                "university_count": len(universities),
+                "country_count": len(countries),
+                "is_cross_university": len(universities) > 1,
+                "top_fields": top_fields,
+                "sample_members": member_list[:5],
+            }
+        )
+
+    results.sort(key=lambda item: item["size"], reverse=True)
+    return results
+
+
 if __name__ == "__main__":
     sample_data = load_sample_data()
     print("1) En güçlü alanlar:", top_fields_per_university(sample_data, limit=3))
@@ -130,4 +183,8 @@ if __name__ == "__main__":
     print(
         "5) Danışman önerisi:",
         recommend_advisors(sample_data, ["Machine Learning", "Deep Learning"]),
+    )
+    print(
+        "6) Araştırma toplulukları:",
+        len(detect_research_communities(sample_data)),
     )
