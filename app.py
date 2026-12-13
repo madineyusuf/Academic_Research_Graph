@@ -392,7 +392,7 @@ def main():
             )
     # 7. TOPLULUK TESPİTİ
     elif section == "Topluluk Tespiti":
-        st.subheader("Bilimsel Araştırma Toplulukları (Community Detection)")
+        st.subheader("Bilimsel Araştırma Toplulukları")
         st.caption(
             "Greedy Modularity algoritması ile ortak çalışma alanlarına sahip akademisyen kümeleri tespit edilir."
         )
