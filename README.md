@@ -60,7 +60,7 @@ streamlit run app.py
 ```
 
 ### 3. Performans Karşılaştırması
-Tüm çiftler ($O(N^2)$) ve Ters İndeks ($O(N \cdot k)$) yaklaşımlarının çalışma süresi ve karşılaştırma sayısı analizini görmek için:
+Tüm çiftler (O(N^2)) ve Ters İndeks (O(N \cdot k)) yaklaşımlarının çalışma süresi ve karşılaştırma sayısı analizini görmek için:
 ```bash
 python3 performance.py
 ```
