@@ -1,6 +1,6 @@
 # Akademik Uzmanlık Ağı ve Araştırma Analiz Platformu
 
-Bu proje, Türkiye, Birleşik Krallık ve ABD'deki **33 üniversitenin** Bilgisayar Bilimleri / Bilgisayar Mühendisliği bölümlerinde görev yapan akademisyenlerin uzmanlık alanlarını iki kaynaktan (**OpenAlex** ve **resmî üniversite web siteleri**) toplayan, normalize eden ve graf tabanlı algoritmalarla analiz eden uçtan uca bir veri bilimi ve ağ analizi uygulamasıdır.
+Bu proje, Türkiye, Birleşik Krallık ve ABD'deki **32 üniversitenin** Bilgisayar Bilimleri / Bilgisayar Mühendisliği bölümlerinde görev yapan akademisyenlerin uzmanlık alanlarını iki kaynaktan (**OpenAlex** ve **resmî üniversite web siteleri**) toplayan, normalize eden ve graf tabanlı algoritmalarla analiz eden uçtan uca bir veri bilimi ve ağ analizi uygulamasıdır.
 1. Geliştirici - Vera Değerli
 2. Geliştirici - Elif Nur Ceyhan
 3. Geliştirici - Madina Yusupova
