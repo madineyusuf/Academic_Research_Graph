@@ -423,8 +423,6 @@
           "fields": [
             "Siber Güvenlik",
             "Yapay Zeka",
-            "Bilgisayar ve İletişim Ağları Education Info : Carolina State University",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/azaim"
@@ -450,7 +448,6 @@
           "fields": [
             "Paralel ve Dağıtık Sistemler",
             "Bulut Bilişim",
-            "Bilgisayar ve İletişim Ağları Education Info : İstanbul Teknik Üniversitesi",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/altilar"
@@ -473,8 +470,6 @@
           "fields": [
             "Biyometri",
             "Yapay Öğrenme",
-            "Görüntü İşleme Education Info : Universitat Karlsruhe",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/ekenel"
@@ -488,8 +483,6 @@
           "fields": [
             "Yapay Zeka",
             "Makine Öğrenmesi",
-            "Veri Madenciliği Education Info : Carnegie Mellon University",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/keskinoz"
@@ -502,8 +495,6 @@
           "department": "Computer Engineering",
           "fields": [
             "İşaret İşleme",
-            "Biyomedikal Education Info : Purdue University",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/kamasak"
@@ -517,8 +508,6 @@
           "fields": [
             "Biyoenformatik",
             "Yapay Zeka",
-            "Ses ve Konuşma İşleme Education Info : University Of Leicester",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/naydin"
@@ -532,8 +521,6 @@
           "fields": [
             "Algoritmalar ve Hesaplama Kuramı",
             "Bilgisayar Yazılımı ve Yazılım Mühendisliği",
-            "Bulut Bilişim Education Info : İstanbul Teknik Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/ovatman"
@@ -546,8 +533,6 @@
           "department": "Computer Engineering",
           "fields": [
             "Bilgisayar Grafiği",
-            "Görüntü İşleme Education Info : Rensselaer Polytechnic Institute",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/ulugbayazit"
@@ -563,8 +548,6 @@
             "Algoritmalar ve Hesaplama Kuramı",
             "Bilgisayar ve İletişim Ağları",
             "Akıllı Sistemler",
-            "Finansal Sistemler Education Info : Technische Universitaet Berlin",
-            "(Post-doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/bahtiyars"
@@ -580,8 +563,6 @@
             "Biyoenformatik",
             "Yapay Zeka",
             "veri bilimi",
-            "tıp bilişimi Education Info : Case Western Reserve University",
-            "(Bütünleşik Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/alicakmak"
@@ -593,8 +574,6 @@
           "institution": "Istanbul Technical University",
           "department": "Computer Engineering",
           "fields": [
-            "Bilgisayar Yazılımı Education Info : Boğaziçi Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/tosunay"
@@ -608,7 +587,6 @@
           "fields": [
             "Bilgisayar ve İletişim Ağları",
             "Bilgisayar Yazılımı ve Yazılım Mühendisliği",
-            "Nesneye Dayalı Modelleme Education Info : İstanbul Teknik Üniversitesi",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/buzluca"
@@ -622,8 +600,6 @@
           "fields": [
             "Yapay Zeka",
             "İnsan-Bilgisayar Etkileşimi",
-            "Robotik Education Info : Tokyo Institute Of Technology",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/incegokh"
@@ -635,8 +611,6 @@
           "institution": "Istanbul Technical University",
           "department": "Computer Engineering",
           "fields": [
-            "Bilgisayar ve İletişim Ağları Education Info : İstanbul Teknik Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/secinti"
@@ -650,7 +624,6 @@
           "fields": [
             "Görüntü İşleme",
             "Yapay Zeka",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/oksuzilkay"
@@ -664,8 +637,6 @@
           "fields": [
             "Veri Madenciliği",
             "Yapay Zeka",
-            "Biyoenformatik Education Info : National Institutes Of Health (nih)",
-            "(Post-doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/baysanm"
@@ -678,8 +649,6 @@
           "department": "Computer Engineering",
           "fields": [
             "Yapay Öğrenme",
-            "Veri Madenciliği Education Info : İstanbul Teknik Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/yyaslan"
@@ -691,8 +660,6 @@
           "institution": "Istanbul Technical University",
           "department": "Computer Engineering",
           "fields": [
-            "Bilgisayar Sistem Yapısı ve Donanımı Education Info : Northeastern University",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/yilmazerayse"
@@ -706,8 +673,6 @@
           "fields": [
             "Bulut Bilişim",
             "Bilgi Güvenliği ve Kriptoloji",
-            "Siber Güvenlik Education Info : İstanbul Teknik Üniversitesi",
-            "Bilgisayar Bilimleri (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/sandikkaya"
@@ -732,8 +697,6 @@
             "Sembolik Hesaplama",
             "Makine Öğrenmesi",
             "Yazılım Test Mühendisliği",
-            "Yapay Zeka Education Info : Boğaziçi Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/yakoroglu"
@@ -756,8 +719,6 @@
           "fields": [
             "Robotik",
             "Yapay Zeka",
-            "Görüntü İşleme Education Info : İstanbul Teknik Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/inceoglua"
@@ -771,8 +732,6 @@
           "fields": [
             "Makine Öğrenmesi",
             "Veri Bilimi",
-            "Klinik Karar Sistemleri Education Info : University Of Glasgow",
-            "(Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/mualkan"
@@ -791,7 +750,6 @@
             "Biyofizik",
             "Simulasyon",
             "Yapay Zeka (Artificial Intelligence)",
-            "Biyomekanik Education Info : İstanbul Teknik Üniversitesi",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/aribas"
@@ -805,7 +763,6 @@
           "fields": [
             "Robotik",
             "Yapay Zeka",
-            "Bilgi Sistemleri Education Info : İstanbul Teknik Üniversitesi",
             "Bilişim Uygulamaları"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/daglarli"
@@ -828,8 +785,6 @@
           "fields": [
             "Makine Öğrenmesi",
             "Görüntü İşleme",
-            "Yapay Zeka Education Info : Milli Savunma Üniversitesi",
-            "Bilgisayar Mühendisliği (dr) (Doktora) Current Unit : Computer and Informatics",
             "Computer Engineering"
           ],
           "source_url": "https://akademi.itu.edu.tr/en/sirtd"
@@ -4619,7 +4574,6 @@
             "systems",
             "with applications in positioning",
             "healthcare",
-            "environmental monitoring and smart cities. Please contact her",
             "if you are interested in applying for a DPhil",
             "data fusion",
             "inference and learning from sensor data",
@@ -17526,11 +17480,7 @@
           "department": "Electrical Engineering and Computer Sciences (CS)",
           "fields": [
             "Biosystems & Computational Biology (BIO)",
-            "Theory (THY)",
-            "Assistants",
-            "Olivia Chen",
-            "695 Soda",
-            "(510) 642-9467"
+            "Theory (THY)"
           ],
           "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/papadimitriou.html"
         },
@@ -17633,11 +17583,7 @@
           "department": "Electrical Engineering and Computer Sciences (CS)",
           "fields": [
             "Biosystems & Computational Biology (BIO)",
-            "Theory (THY)",
-            "Assistants",
-            "Olivia Chen",
-            "695 Soda",
-            "(510) 642-9467"
+            "Theory (THY)"
           ],
           "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/rao.html"
         },
@@ -17648,12 +17594,7 @@
           "institution": "University of California, Berkeley",
           "department": "Electrical Engineering and Computer Sciences (CS)",
           "fields": [
-            "Operating Systems & Networking (OSNT)",
-            "Assistants",
-            "Carlyn Chinen",
-            "Ivan Ortega",
-            "465A Soda Soda",
-            "(510) 708-8604"
+            "Operating Systems & Networking (OSNT)"
           ],
           "source_url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/ratnasamy.html"
         },
@@ -22369,7 +22310,6 @@
           "fields": [
             "I am currently recruiting PhD students!",
             "Feel free to",
-            "contact me",
             "with your CV",
             "transcripts and your research interests!",
             "YouTube",
@@ -22643,7 +22583,6 @@
             "logic and verification",
             "adaptable and resilient concurrent and distributed systems",
             "you are welcome to",
-            "contact me",
             "Research groups",
             "Glasgow Systems",
             "Formal Analysis",
@@ -23573,7 +23512,6 @@
           "fields": [
             "Personal site",
             "Formal Verification and Model checking",
-            "BoRAT Breakout Room Allocation schedule tool",
             "robots",
             "Specifically my research interests include",
             "Modelling and Verification",
@@ -24223,7 +24161,6 @@
             "enable sustained XR use in everyday work contexts",
             "Social XR",
             "I study social interaction in XR environments",
-            "gaze and eye contact",
             "can be represented and interpreted to support natural",
             "engaging",
             "effective social interaction",

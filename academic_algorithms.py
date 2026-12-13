@@ -127,7 +127,9 @@ def academics_at_university(academics, university):
     return [
         academic
         for academic in academics
-        if str(academic.get("university", "")).strip().casefold() == wanted
+        if str(
+            academic.get("institution", academic.get("university", ""))
+        ).strip().casefold() == wanted
     ]
 
 

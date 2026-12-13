@@ -122,6 +122,32 @@ for _label, _variants in SYNONYMS.items():
 
 _SMALL = {"and", "or", "of", "in", "for", "the", "to", "with", "on", "at", "by", "a", "an", "via"}
 
+# Web sayfalarındaki iletişim/menü/footer metinlerinin çalışma alanı olarak
+# kaydedilmesini önleyen son güvenlik katmanı. "Proof Assistants" gibi gerçek
+# araştırma alanları korunur; yalnızca tek başına gürültü olan değerler elenir.
+_FIELD_NOISE_EXACT = {
+    "assistants",
+    "olivia chen",
+    "carlyn chinen",
+    "ivan ortega",
+    "695 soda",
+    "465a soda soda",
+}
+_CONTACT_OR_NOISE_RE = re.compile(
+    r"(?:@|https?://|www\.|\(\s*\d{3}\s*\)\s*\d{3}[-. ]\d{4}|"
+    r"\b(?:education info|current unit|phone|telephone|tel|fax|office|room|"
+    r"address|location|contact|soda)\b)",
+    re.IGNORECASE,
+)
+
+
+def is_valid_field(value: str) -> bool:
+    """Bir değerin araştırma alanı olarak güvenle tutulup tutulamayacağını döndürür."""
+    text = clean(value)
+    if not text or text.casefold() in _FIELD_NOISE_EXACT:
+        return False
+    return _CONTACT_OR_NOISE_RE.search(text) is None
+
 
 def display_label(value: str) -> str:
     """Kanonik eşleşme yoksa okunabilir 'Title Case' etiketi üretir (kısaltmaları korur)."""
@@ -162,7 +188,7 @@ def dedupe_source(fields: list[str]) -> list[str]:
     for f in fields or []:
         text = clean(f)
         k = fold(text)
-        if text and k not in seen:
+        if is_valid_field(text) and k not in seen:
             seen.add(k)
             result.append(text)
     return result

@@ -1,6 +1,19 @@
-# Veri kalitesi raporu
+# Final teslim veri seti özeti
 
-Oluşturulma: 2026-12-13T08:51:24+00:00
+| Ölçüt | Değer |
+|---|---:|
+| Final kayıt sayısı | 1250 |
+| Üniversite sayısı | 32 |
+| Eksik zorunlu alan içeren kayıt | 0 |
+| E-posta/telefon içeren alan | 0 |
+
+Final veri seti; `name`, `title`, `country`, `institution`, `department` ve en az bir `fields` değeri bulunan gerçek kaynak kayıtlarından oluşturulmuştur. Eksik unvan, bölüm veya çalışma alanı bulunan kayıtlar final veri setine alınmamıştır. Aşağıdaki toplama ayrıntıları, final filtrelemeden önceki 5206 kayıtlık ham/normalize aşamasına aittir.
+
+---
+
+# Önceki toplama ve normalizasyon kalite raporu
+
+Oluşturulma: 2026-12-13T14:53:16+00:00
 
 ## 1. Genel özet
 
