@@ -297,12 +297,7 @@
     "country": "Turkey",
     "institution": "Middle East Technical University",
     "department": "Computer Engineering",
-    "fields": [
-      "Privacy",
-      "Hybrid Intelligence",
-      "Responsible AI",
-      "Algorithms"
-    ]
+    "fields": ["Privacy", "Hybrid Intelligence", "Responsible AI", "Algorithms"]
   },
   {
     "name": "Çağrı Toraman",
@@ -338,10 +333,7 @@
     "country": "Turkey",
     "institution": "Middle East Technical University",
     "department": "Computer Engineering",
-    "fields": [
-      "Natural Computing",
-      "Swarm Robotics"
-    ]
+    "fields": ["Natural Computing", "Swarm Robotics"]
   },
   {
     "name": "Onur Tolga Şehitoğlu",
@@ -364,27 +356,7 @@
     "country": "Turkey",
     "institution": "Middle East Technical University",
     "department": "Computer Engineering",
-    "fields": [
-      "Parallel",
-      "Cluster",
-      "Grid and Cloud Computing",
-      "Dumlupınar Bulvarı No:1",
-      "\"pathPrefix\":\"en\\/\"",
-      "\"currentPath\":\"node\\/17\"",
-      "\"currentPathIsAdmin\":false",
-      "\"isFront\":false",
-      "\"currentLanguage\":\"en\"}",
-      "\"pluralDelimiter\":\"\\u0003\"",
-      "\"gtag\":{\"tagId\":\"G-RFERXHTFMV\"",
-      "\"consentMode\":false",
-      "\"otherIds\":[\"\"]",
-      "\"events\":[]",
-      "\"additionalConfigInfo\":[]}",
-      "\"suppressDeprecationErrors\":true",
-      "\"ajaxTrustedUrl\":{\"\\/en\\/search\\/node\":true}",
-      "\"user\":{\"uid\":0",
-      "\"permissionsHash\":\"49dadb20b1438e5780744b819ea4cc0ca23c970cefc2449fa8c292fcb5e36652\"}}"
-    ]
+    "fields": ["Parallel", "Cluster", "Grid and Cloud Computing"]
   },
   {
     "name": "Aytuğ Onan",
@@ -734,9 +706,7 @@
     "country": "Turkey",
     "institution": "Boğaziçi University",
     "department": "Computer Engineering",
-    "fields": [
-      "Cognitive Radio Networks and Spectrum Sensing"
-    ]
+    "fields": ["Cognitive Radio Networks and Spectrum Sensing"]
   },
   {
     "name": "Mehmet Turan",
@@ -1231,11 +1201,7 @@
     "country": "Turkey",
     "institution": "Hacettepe University",
     "department": "Computer Engineering",
-    "fields": [
-      "Computer Vision",
-      "Information Security",
-      "Distributed Systems"
-    ]
+    "fields": ["Computer Vision", "Information Security", "Distributed Systems"]
   },
   {
     "name": "Ufuk ÇELİKCAN",
@@ -1595,10 +1561,7 @@
     "country": "Turkey",
     "institution": "Hacettepe University",
     "department": "Computer Engineering",
-    "fields": [
-      "Computer Vision",
-      "Human Action/Activity Understanding"
-    ]
+    "fields": ["Computer Vision", "Human Action/Activity Understanding"]
   },
   {
     "name": "Lale ÖZKAHYA",
@@ -1606,10 +1569,7 @@
     "country": "Turkey",
     "institution": "Hacettepe University",
     "department": "Computer Engineering",
-    "fields": [
-      "Combinatorics",
-      "Graph Theory and Their Applications"
-    ]
+    "fields": ["Combinatorics", "Graph Theory and Their Applications"]
   },
   {
     "name": "Ahmet Murat Özbayoğlu",
@@ -1668,11 +1628,7 @@
     "country": "Turkey",
     "institution": "TOBB University of Economics and Technology",
     "department": "Computer Engineering",
-    "fields": [
-      "Computational Geometry",
-      "Örgü Oluşturma",
-      "Computer Graphics"
-    ]
+    "fields": ["Computational Geometry", "Örgü Oluşturma", "Computer Graphics"]
   },
   {
     "name": "Kemal Bıçakcı",
@@ -2034,11 +1990,7 @@
     "country": "Turkey",
     "institution": "Yıldız Technical University",
     "department": "Computer Engineering",
-    "fields": [
-      "Medical Image Analysis",
-      "Ses İşleme",
-      "Machine Learning"
-    ]
+    "fields": ["Medical Image Analysis", "Ses İşleme", "Machine Learning"]
   },
   {
     "name": "Oğuz ALTUN",
@@ -2278,10 +2230,7 @@
     "country": "Turkey",
     "institution": "Dokuz Eylül University",
     "department": "Computer Engineering",
-    "fields": [
-      "Machine Learning",
-      "Data Mining"
-    ]
+    "fields": ["Machine Learning", "Data Mining"]
   },
   {
     "name": "Elife ÖZTÜRK KIYAK",
@@ -2289,10 +2238,7 @@
     "country": "Turkey",
     "institution": "Dokuz Eylül University",
     "department": "Computer Engineering",
-    "fields": [
-      "Bilgisayar Bilimleri",
-      "Genel Bilgisayar Bilimi"
-    ]
+    "fields": ["Bilgisayar Bilimleri", "Genel Bilgisayar Bilimi"]
   },
   {
     "name": "Dalal Alrajeh",
@@ -2340,10 +2286,7 @@
     "country": "United Kingdom",
     "institution": "Imperial College London",
     "department": "Computing",
-    "fields": [
-      "Medical Image Analysis and Understanding",
-      "Machine Learning"
-    ]
+    "fields": ["Medical Image Analysis and Understanding", "Machine Learning"]
   },
   {
     "name": "Francesco Belardinelli",
@@ -2436,11 +2379,7 @@
     "country": "United Kingdom",
     "institution": "Imperial College London",
     "department": "Computing",
-    "fields": [
-      "Robotics",
-      "Artificial Intelligence",
-      "Robot Learning"
-    ]
+    "fields": ["Robotics", "Artificial Intelligence", "Robot Learning"]
   },
   {
     "name": "David Schall",
@@ -2857,9 +2796,7 @@
     "country": "United Kingdom",
     "institution": "Imperial College London",
     "department": "Computing",
-    "fields": [
-      "Security and Resilience of Enterprise"
-    ]
+    "fields": ["Security and Resilience of Enterprise"]
   },
   {
     "name": "Sergio Maffeis",
@@ -2987,9 +2924,7 @@
     "country": "United Kingdom",
     "institution": "Imperial College London",
     "department": "Computing",
-    "fields": [
-      "Theory of Concurrency and Reversible Computation"
-    ]
+    "fields": ["Theory of Concurrency and Reversible Computation"]
   },
   {
     "name": "Peter Pietzuch",
@@ -3330,7 +3265,6 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Research Interests Lie on the Analysis",
       "Verification",
       "Formal Methods in Verification",
       "Petri Nets in System Modeling",
@@ -3343,9 +3277,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "My Research Interests Include"
-    ]
+    "fields": ["My Research Interests Include"]
   },
   {
     "name": "Jonathan Barrett",
@@ -3353,10 +3285,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "My Research Is Interdisciplinary",
-      "Spanning Computer Science"
-    ]
+    "fields": ["Spanning Computer Science"]
   },
   {
     "name": "Michael Benedikt",
@@ -3455,13 +3384,7 @@
       "I Mainly Focused on Privacy-type Security Properties Such As Anonymity",
       "Privacy",
       "Unlinkability",
-      "Through My Work on ProVerif",
       "I Have Tackled a Broader Set of Security Properties",
-      "For Example Accountability",
-      "Injective-correspondence",
-      "End-to-end Verifiability",
-      "Liveness. My Research Aims at Verifying Relevant Security Protocols",
-      "E.g. TLS",
       "Cryptocurrency Blockchain Based Protocols",
       "Electronic Voting Protocols",
       "RFID Protocols",
@@ -3476,12 +3399,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "My Research Interests Lie at the Intersection of",
-      "3D Computer Vision",
-      "And",
-      "Computer Graphics"
-    ]
+    "fields": ["3D Computer Vision", "And", "Computer Graphics"]
   },
   {
     "name": "Christian Coester",
@@ -3489,10 +3407,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "NEWS",
-      "The K-server Conjecture Is True"
-    ]
+    "fields": ["NEWS", "The K-server Conjecture Is True"]
   },
   {
     "name": "Graham Cormode",
@@ -3561,10 +3476,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Lin Li",
-      "Research Associate"
-    ]
+    "fields": ["Lin Li", "Research Associate"]
   },
   {
     "name": "Andreas Galanis",
@@ -3572,10 +3484,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "See My",
-      "Personal Webpage"
-    ]
+    "fields": ["See My", "Personal Webpage"]
   },
   {
     "name": "David Gavaghan",
@@ -3583,10 +3492,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Tumour Development",
-      "Electrochemical Measurement Techniques"
-    ]
+    "fields": ["Tumour Development", "Electrochemical Measurement Techniques"]
   },
   {
     "name": "Jeremy Gibbons",
@@ -3595,7 +3501,6 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Research Interests Are in Programming Methodology—that Is",
       "In Better Languages for Writing Computer Programs",
       "Functional Languages",
       "Blog"
@@ -3607,9 +3512,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Stefano Gogioso Is a Mathematician and Computer Scientist"
-    ]
+    "fields": ["Stefano Gogioso Is a Mathematician and Computer Scientist"]
   },
   {
     "name": "Leslie Ann Goldberg",
@@ -3618,31 +3521,13 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "Specifically",
-      "I Work on the Design and Analysis of",
       "Randomised Algorithms",
       "Randomised Algorithms Arise in Many Computational",
-      "Contexts Including",
       "Communication and Information Spread in Networks",
       "Analysing Computational Models From Statistical Physics (and Other Models Where",
       "Local Interactions Influence Global Structure)",
-      "Learning",
-      "My Research Focuses on the Rigorous",
-      "Mathematical",
       "Analysis of These Algorithms - Proving",
-      "Results About How Long the Algorithms Take",
-      "How Accurate They Are",
-      "I Am Also Interested in Related Questions From",
-      "Computational Complexity",
-      "This Research Is Part of the",
-      "Algorithms",
-      "Complexity Theory Research Theme",
-      "At Oxford. More Widely",
-      "It Is at the Intersection of",
-      "Combinatorics",
-      "Probability",
-      "And",
-      "Computer Science"
+      "Computational Complexity"
     ]
   },
   {
@@ -3651,10 +3536,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Louise Axon-Jones",
-      "Senior Research Associate"
-    ]
+    "fields": ["Louise Axon-Jones", "Senior Research Associate"]
   },
   {
     "name": "Christoph Haase",
@@ -3662,11 +3544,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "For Further Information",
-      "See My",
-      "Personal Webpage"
-    ]
+    "fields": ["For Further Information", "See My", "Personal Webpage"]
   },
   {
     "name": "Hamed Haddadi",
@@ -3674,21 +3552,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "I Am Interested in All Aspects of Networked Systems",
-      "Privacy",
-      "DPhil in Computer Science",
-      "Including",
-      "Departmental Scholarships",
-      "University’s Graduate Funding",
-      "Colleges’ Own Scholarships",
-      "Oxford-Max-Planck Doctoral Programme",
-      "EIT Scholarships",
-      "China Oxford Scholarship Fund",
-      "The Rhodes Scholarships for Hong Kong",
-      "Clarendon Fund",
-      "Many More Options"
-    ]
+    "fields": ["DPhil in Computer Science"]
   },
   {
     "name": "Matty Hoban",
@@ -3697,12 +3561,9 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "I Am Interested in",
       "Quantum Computing",
-      "The",
       "Foundations of Quantum Computing",
-      "Their Intersection",
-      "Especially If It Involves Quantum Non-locality"
+      "Their Intersection"
     ]
   },
   {
@@ -3712,18 +3573,9 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Research Interests Include Knowledge Representation",
-      "Ontologies",
-      "And",
-      "Ontology Languages",
-      "Modal and",
       "Description Logics",
       "Automated Reasoning",
-      "Implementation and Optimisation of",
       "Reasoning Systems",
-      "Applications in Areas Such As",
-      "e-Science",
-      "The",
       "Semantic Web",
       "Semantic Web and Ontologies",
       "Logic, Reasoning, and Knowledge",
@@ -3738,17 +3590,11 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Core Research Is in",
       "Graph Theory",
       "Descriptive Complexity Theory",
       "Graph Machine Learning",
-      "In",
-      "Verification",
-      "I Have Further Publications and Current Projects in",
       "Automata Theory",
-      "At the Intersection of",
       "Machine Learning",
-      "And",
       "Biomedicine"
     ]
   },
@@ -3773,7 +3619,6 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Research Interests Include",
       "Algorithmic Aspects of Game Theory",
       "Economics and Networks",
       "Online Algorithms",
@@ -3789,9 +3634,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Research Output"
-    ]
+    "fields": ["Research Output"]
   },
   {
     "name": "Andrew Martin",
@@ -3831,9 +3674,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "AI for Computational Science"
-    ]
+    "fields": ["AI for Computational Science"]
   },
   {
     "name": "Boris Motik",
@@ -3841,14 +3682,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Semantic Web",
-      "In the Past",
-      "My Research Is Focused Around the Ontology Language",
-      "OWL",
-      "More Recently",
-      "I Am Studying the Related Theoretical and Practical Problems"
-    ]
+    "fields": ["Semantic Web", "OWL"]
   },
   {
     "name": "Andrzej Murawski",
@@ -3856,9 +3690,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Automata Theory"
-    ]
+    "fields": ["Automata Theory"]
   },
   {
     "name": "Ana Namburete",
@@ -3894,10 +3726,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Reliable",
-      "Detect When Something Has Gone Wrong"
-    ]
+    "fields": ["Reliable", "Detect When Something Has Gone Wrong"]
   },
   {
     "name": "Joe Pitt-Francis",
@@ -3920,10 +3749,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Milad Rezaee Barzani",
-      "EPSRC Doctoral Prize Researcher"
-    ]
+    "fields": ["Milad Rezaee Barzani", "EPSRC Doctoral Prize Researcher"]
   },
   {
     "name": "Blanca Rodriguez",
@@ -3931,9 +3757,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Here"
-    ]
+    "fields": ["Here"]
   },
   {
     "name": "Alex Rogers",
@@ -3991,10 +3815,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Quantum Complexity Theory",
-      "Quantum Learning Theory"
-    ]
+    "fields": ["Quantum Complexity Theory", "Quantum Learning Theory"]
   },
   {
     "name": "Niki Trigoni",
@@ -4072,7 +3893,6 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Research Develops Machine Learning Methods for Medical Image Analysis",
       "Segmentation",
       "3D Reconstruction",
       "While Ensuring Trust and Fairness in Healthcare AI"
@@ -4084,9 +3904,7 @@
     "country": "United Kingdom",
     "institution": "University of Oxford",
     "department": "Computer Science",
-    "fields": [
-      "Multiphysics Problems Arising in Physiology and Biology"
-    ]
+    "fields": ["Multiphysics Problems Arising in Physiology and Biology"]
   },
   {
     "name": "Michael Wooldridge",
@@ -4095,7 +3913,6 @@
     "institution": "University of Oxford",
     "department": "Computer Science",
     "fields": [
-      "My Research Area Is Artificial Intelligence",
       "Within That Field",
       "Four Hundred and Fifty Articles",
       "See Also My",
@@ -4127,9 +3944,7 @@
     "country": "United Kingdom",
     "institution": "University of Cambridge",
     "department": "Computer Science and Technology",
-    "fields": [
-      "Papers"
-    ]
+    "fields": ["Papers"]
   },
   {
     "name": "Sauerwald, Thomas",
@@ -4142,7 +3957,6 @@
       "In Particular for Distributed Computing (visualisations",
       "Balanced Allocations in Batches",
       "Balls-into-Bins Processes",
-      "(by Dimitris Los)",
       "Poster on",
       "Load Balancing",
       "Markov Chains and Random Walks (slides on",
@@ -4279,9 +4093,7 @@
     "country": "United Kingdom",
     "institution": "University of Sheffield",
     "department": "Computer Science",
-    "fields": [
-      "Detection and Retrieval"
-    ]
+    "fields": ["Detection and Retrieval"]
   },
   {
     "name": "Heidi Christensen",
@@ -4634,9 +4446,7 @@
     "country": "United Kingdom",
     "institution": "University of Sheffield",
     "department": "Computer Science",
-    "fields": [
-      "Computer Vision and Finance"
-    ]
+    "fields": ["Computer Vision and Finance"]
   },
   {
     "name": "Denis Newman-Griffis",
@@ -4649,19 +4459,12 @@
       "Critical Disability Studies",
       "Health Informatics",
       "Critical Data Studies and Linguistics",
-      "My Recent Research Generally Follows Three Themes",
       "Responsible AI Practices",
-      "I Am Leading the Research on Research Institute’s",
       "GRAIL",
-      "Supported by an International Collaboration of Research Funding Agencies",
       "Data",
       "Artificial Intelligence",
       "Disability",
-      "Practical Health NLP",
-      "Developing New Approaches for Evaluating Real-world Impact of Health NLP",
-      "I Am Interested in Supervising PhD Projects Across These Areas",
-      "Particularly Statistical Analysis and Machine Learning",
-      "But My Work Includes Survey-based and Qualitative Methods As Well"
+      "Practical Health NLP"
     ]
   },
   {
@@ -4703,9 +4506,7 @@
     "country": "United Kingdom",
     "institution": "University of Sheffield",
     "department": "Computer Science",
-    "fields": [
-      "Text Complexity and Text Generation"
-    ]
+    "fields": ["Text Complexity and Text Generation"]
   },
   {
     "name": "Aryan Pasikhani",
@@ -4754,11 +4555,6 @@
     "institution": "University of Sheffield",
     "department": "Computer Science",
     "fields": [
-      "My Research Is Within the Areas of Cognitive Neuroscience",
-      "Of the Latter a Human-machine Interface",
-      "Current Research Is Directed Towards",
-      "Active Touch Sensing for Attention",
-      "Orienting",
       "Spatial Memory",
       "Assistive and Companion Robotic Technologies",
       "Haptic Interfaces for Sensory Augmentation",
@@ -4766,7 +4562,6 @@
       "And",
       "Societal and Ethical Issues in Technology",
       "Adaptive Behaviour Research Group",
-      "The",
       "Active Touch Laboratory",
       "Psychiatry, Mental Health, Neuroscience",
       "Reinforcement Learning in Robotics"
@@ -5096,9 +4891,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Mohammad Abdulaziz",
@@ -5106,9 +4899,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Ruba Abu-Salma",
@@ -5116,9 +4907,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Mubashara Akhtar",
@@ -5126,9 +4915,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Martin Albrecht",
@@ -5136,9 +4923,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Muhammad Abdul Basit Malik",
@@ -5146,9 +4931,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Peter Baudains",
@@ -5156,9 +4939,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Caitlin Bentley",
@@ -5166,9 +4947,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Katie Bentley",
@@ -5176,10 +4955,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Biomedical and Life Sciences",
-      "Computer Science"
-    ]
+    "fields": ["Biomedical and Life Sciences", "Computer Science"]
   },
   {
     "name": "Jeroen Berrevoets",
@@ -5187,9 +4963,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Elfia Bezou-Vrakatseli",
@@ -5211,9 +4985,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Rita Borgo",
@@ -5221,9 +4993,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Martim Brandão",
@@ -5231,9 +5001,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Silvia Butti",
@@ -5241,9 +5009,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Gerard Canal",
@@ -5266,9 +5032,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Jonathan Cardoso-Silva",
@@ -5276,9 +5040,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Luis Carlos Garcia Peraza Herrera",
@@ -5286,9 +5048,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Lorenzo Cavallaro",
@@ -5296,9 +5056,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Panagiotis Charalampopoulos",
@@ -5306,9 +5064,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Hubie Chen",
@@ -5316,9 +5072,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Hana Chockler",
@@ -5326,9 +5080,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Oana Cocarascu",
@@ -5336,9 +5088,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Amanda Coles",
@@ -5346,9 +5096,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Andrew Coles",
@@ -5356,9 +5104,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Michael Cook",
@@ -5366,9 +5112,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Kovila Coopamootoo",
@@ -5376,9 +5120,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Colin Cooper",
@@ -5386,9 +5128,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Maxime Crochemore",
@@ -5408,9 +5148,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Killian Davitt",
@@ -5418,9 +5156,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Bart De Keijzer",
@@ -5428,9 +5164,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Linus Dietz",
@@ -5438,9 +5172,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Senir Dinar",
@@ -5448,9 +5180,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Benjamin Dowling",
@@ -5458,9 +5188,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Yali Du",
@@ -5468,9 +5196,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Jide Edu",
@@ -5478,9 +5204,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Khen Elimelech",
@@ -5488,9 +5212,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Karine Even-Mendoza",
@@ -5498,9 +5220,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Maribel Fernández",
@@ -5537,9 +5257,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Letizia Gionfrida",
@@ -5547,9 +5265,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Lin Gui",
@@ -5569,9 +5285,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Yulan He",
@@ -5593,9 +5307,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Gunel Jahangirova",
@@ -5603,9 +5315,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Andrew Jones",
@@ -5613,9 +5323,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Stephen Kell",
@@ -5623,9 +5331,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Ian Kenny",
@@ -5633,9 +5339,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Jeroen Keppens",
@@ -5643,9 +5347,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "David Kohan Marzagão",
@@ -5653,9 +5355,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Michael Kölling",
@@ -5663,10 +5363,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science",
-      "Education"
-    ]
+    "fields": ["Computer Science", "Education"]
   },
   {
     "name": "Elisavet Koutsiana",
@@ -5674,9 +5371,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Agi Kurucz",
@@ -5684,9 +5379,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Ievgeniia Kuzminykh",
@@ -5694,9 +5387,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Kevin Lano",
@@ -5719,9 +5410,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Stefanos Leonardos",
@@ -5729,9 +5418,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Matteo Leonetti",
@@ -5739,9 +5426,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Dimitrios Letsios",
@@ -5749,9 +5434,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Ling Li",
@@ -5759,9 +5442,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Yijing Li",
@@ -5769,10 +5450,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science",
-      "Geography"
-    ]
+    "fields": ["Computer Science", "Geography"]
   },
   {
     "name": "Edwin Lock",
@@ -5780,9 +5458,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Derek Long",
@@ -5804,9 +5480,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Michael Luck",
@@ -5814,9 +5488,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Leonardo Magela Cunha",
@@ -5824,9 +5496,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Gabriel Maia Rocha Amaral",
@@ -5834,9 +5504,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Frederik Mallmann-Trenn",
@@ -5844,9 +5512,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Peter McBurney",
@@ -5867,9 +5533,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Albert Meroño Peñuela",
@@ -5877,9 +5541,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Marcus Messer",
@@ -5887,9 +5549,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Sanjay Modgil",
@@ -5897,9 +5557,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Francesca Mosca",
@@ -5907,9 +5565,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Mohammad Reza Mousavi",
@@ -5932,9 +5588,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Timothy Neate",
@@ -5942,9 +5596,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Ngoc Khanh Nguyen",
@@ -5952,9 +5604,7 @@
     "country": "United Kingdom",
     "institution": "King's College London",
     "department": "Informatics",
-    "fields": [
-      "Computer Science"
-    ]
+    "fields": ["Computer Science"]
   },
   {
     "name": "Elena Simperl",
@@ -6027,9 +5677,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Innovative Human-Technology Interaction"
-    ]
+    "fields": ["Innovative Human-Technology Interaction"]
   },
   {
     "name": "Xavier Carpent",
@@ -6037,9 +5685,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Xavier's Current Research Interests Includes"
-    ]
+    "fields": ["Xavier's Current Research Interests Includes"]
   },
   {
     "name": "Xin Chen",
@@ -6058,9 +5704,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Ethics…"
-    ]
+    "fields": ["Ethics…"]
   },
   {
     "name": "Joel Fischer",
@@ -6119,9 +5763,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "In My Research"
-    ]
+    "fields": ["In My Research"]
   },
   {
     "name": "Chris Greenhalgh",
@@ -6180,9 +5822,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Namely the Theories of Higher-dimensional…"
-    ]
+    "fields": ["Namely the Theories of Higher-dimensional…"]
   },
   {
     "name": "Dario Landa-Silva",
@@ -6191,7 +5831,6 @@
     "institution": "University of Nottingham",
     "department": "Computer Science",
     "fields": [
-      "My Research Interests Are in the Interface Between Computer Science",
       "Operations Research and Artificial Intelligence for the Application of Modeling",
       "Search and Optimization Techniques to Underpin…"
     ]
@@ -6202,9 +5841,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "An Intuitive Way…"
-    ]
+    "fields": ["An Intuitive Way…"]
   },
   {
     "name": "Dan Marsden",
@@ -6213,8 +5850,7 @@
     "institution": "University of Nottingham",
     "department": "Computer Science",
     "fields": [
-      "I Am a Theoretical Computer Scientist",
-      "Interested in Logic",
+      "Theoretical Computer Science",
       "Category Theory and the Foundations of Computer Science"
     ]
   },
@@ -6261,9 +5897,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "My Research Is in Computer Vision"
-    ]
+    "fields": ["Computer Vision"]
   },
   {
     "name": "Tony Pridmore",
@@ -6296,7 +5930,7 @@
     "institution": "University of Nottingham",
     "department": "Computer Science",
     "fields": [
-      "My Research Interest Spans the Areas of Cognitive",
+      "Cognitive",
       "Self Organised",
       "Opportunistic and Delay-Tolerant Networks",
       "Mobile Ad Hoc Networks",
@@ -6322,13 +5956,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "I Am Part of the",
-      "Trustworthy Autonomous Systems",
-      "(TAS) Hub and",
-      "Responsible AI UK",
-      "Research Programmes"
-    ]
+    "fields": ["Trustworthy Autonomous Systems", "Research Programmes"]
   },
   {
     "name": "Peer-Olaf Siebers",
@@ -6336,9 +5964,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Multi-Agent Systems and Negotiation"
-    ]
+    "fields": ["Multi-Agent Systems and Negotiation"]
   },
   {
     "name": "Bernd Stahl",
@@ -6359,9 +5985,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "With a Particular Focus on Gait and Ambulation.…"
-    ]
+    "fields": ["With a Particular Focus on Gait and Ambulation.…"]
   },
   {
     "name": "Jamie Twycross",
@@ -6388,9 +6012,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "My Current Research Investigates the Intersection of Creativity and AI"
-    ]
+    "fields": ["Intersection of Creativity and AI"]
   },
   {
     "name": "Helena Webb",
@@ -6425,7 +6047,6 @@
     "institution": "University of Nottingham",
     "department": "Computer Science",
     "fields": [
-      "My Current Research Focuses on the Development of Efficient",
       "Reliable",
       "Intelligent Artificial Intelligence (AI) Systems",
       "With Particular Emphasis on Generative AI",
@@ -6439,11 +6060,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Neural Network",
-      "Human-Computer Interaction",
-      "Others"
-    ]
+    "fields": ["Neural Network", "Human-Computer Interaction", "Others"]
   },
   {
     "name": "Wing Loon Chee",
@@ -6464,9 +6081,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "The Lambert W Function and Its Generalisation"
-    ]
+    "fields": ["The Lambert W Function and Its Generalisation"]
   },
   {
     "name": "Michael J H Chung",
@@ -6474,9 +6089,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Cryptography"
-    ]
+    "fields": ["Cryptography"]
   },
   {
     "name": "Yasir Hafeez",
@@ -6545,9 +6158,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "NLP-Derived Semantic Representations of Overreliance on AI"
-    ]
+    "fields": ["NLP-Derived Semantic Representations of Overreliance on AI"]
   },
   {
     "name": "Tomas Maul",
@@ -6555,9 +6166,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Overview"
-    ]
+    "fields": ["Overview"]
   },
   {
     "name": "Kher Hui Ng",
@@ -6565,9 +6174,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "The Future of Learning"
-    ]
+    "fields": ["The Future of Learning"]
   },
   {
     "name": "Kalaimagal Ramakrishnan",
@@ -6587,10 +6194,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "My Research Focuses on Human Computer Interaction",
-      "Accessible Interface Design"
-    ]
+    "fields": ["Accessible Interface Design"]
   },
   {
     "name": "K R Selvaraj",
@@ -6598,9 +6202,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "I Am Currently Interested in Creating a Framework For…"
-    ]
+    "fields": ["Framework"]
   },
   {
     "name": "Buang Ann Tay",
@@ -6608,9 +6210,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Research Fields"
-    ]
+    "fields": ["Research Fields"]
   },
   {
     "name": "Sing Poh Toh",
@@ -6618,9 +6218,7 @@
     "country": "United Kingdom",
     "institution": "University of Nottingham",
     "department": "Computer Science",
-    "fields": [
-      "Present: Thinking Skills in Physics Learning"
-    ]
+    "fields": ["Present: Thinking Skills in Physics Learning"]
   },
   {
     "name": "Grace Lee Ching Yap",
@@ -6629,8 +6227,6 @@
     "institution": "University of Nottingham",
     "department": "Computer Science",
     "fields": [
-      "I Am Interested in Various Aspects of Computational Statistics",
-      "My Research Area Involves State Space Models",
       "Markov Switching Models and Long Memory Processes",
       "Time Series Analysis"
     ]
@@ -6677,9 +6273,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Sophia Ananiadou",
@@ -6700,9 +6294,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Riza Theresa Batista-Navarro",
@@ -6736,9 +6328,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Gavin Brown",
@@ -6746,9 +6336,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Angelo Cangelosi",
@@ -6767,9 +6355,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Jiaoyan Chen",
@@ -6777,9 +6363,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Information Management"
-    ]
+    "fields": ["Information Management"]
   },
   {
     "name": "Ke Chen",
@@ -6787,9 +6371,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Sarah Clinch",
@@ -6797,9 +6379,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Emily Collins",
@@ -6807,9 +6387,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Autonomy and Verification"
-    ]
+    "fields": ["Autonomy and Verification"]
   },
   {
     "name": "Lucas Cordeiro",
@@ -6832,9 +6410,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Louise Dennis",
@@ -6857,9 +6433,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Neuromorphic Systems"
-    ]
+    "fields": ["Neuromorphic Systems"]
   },
   {
     "name": "Clare Dixon",
@@ -6867,9 +6441,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Autonomy and Verification"
-    ]
+    "fields": ["Autonomy and Verification"]
   },
   {
     "name": "Daniel Dresner",
@@ -6877,9 +6449,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Suzanne Embury",
@@ -6887,9 +6457,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Information Management"
-    ]
+    "fields": ["Information Management"]
   },
   {
     "name": "Marie Farrell",
@@ -6897,9 +6465,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Autonomy and Verification"
-    ]
+    "fields": ["Autonomy and Verification"]
   },
   {
     "name": "Michael Fisher",
@@ -6921,9 +6487,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Alejandro Frangi",
@@ -6942,9 +6506,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "James Garside",
@@ -6952,9 +6514,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Advanced Processor Technologies"
-    ]
+    "fields": ["Advanced Processor Technologies"]
   },
   {
     "name": "Carole Goble",
@@ -6975,9 +6535,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Advanced Processor Technologies"
-    ]
+    "fields": ["Advanced Processor Technologies"]
   },
   {
     "name": "Will Griggs",
@@ -6985,9 +6543,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Nano-engineering and Spintronic Technologies"
-    ]
+    "fields": ["Nano-engineering and Spintronic Technologies"]
   },
   {
     "name": "Simon Harper",
@@ -7008,9 +6564,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Mehran Hosseini",
@@ -7018,9 +6572,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Autonomy and Verification"
-    ]
+    "fields": ["Autonomy and Verification"]
   },
   {
     "name": "Duncan Hull",
@@ -7053,9 +6605,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "John Keane",
@@ -7077,9 +6627,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Konstantin Korovin",
@@ -7087,9 +6635,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Formal Methods"
-    ]
+    "fields": ["Formal Methods"]
   },
   {
     "name": "Christos-Efthymios Kotselidis",
@@ -7097,9 +6643,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Advanced Processor Technologies"
-    ]
+    "fields": ["Advanced Processor Technologies"]
   },
   {
     "name": "Chenghua Lin",
@@ -7137,9 +6681,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Edoardo Manino",
@@ -7147,9 +6689,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Alexandre Marcireau",
@@ -7157,9 +6697,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Neuromorphic Systems"
-    ]
+    "fields": ["Neuromorphic Systems"]
   },
   {
     "name": "Zahra Montazeri",
@@ -7167,9 +6705,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Christoforos Moutafis",
@@ -7177,9 +6713,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Nano-engineering and Spintronic Technologies"
-    ]
+    "fields": ["Nano-engineering and Spintronic Technologies"]
   },
   {
     "name": "Tingting Mu",
@@ -7187,9 +6721,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Anirbit Mukherjee",
@@ -7197,9 +6729,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Mustafa Mustafa",
@@ -7207,9 +6737,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Goran Nenadic",
@@ -7231,9 +6759,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Nano-engineering and Spintronic Technologies"
-    ]
+    "fields": ["Nano-engineering and Spintronic Technologies"]
   },
   {
     "name": "Pierre Olivier",
@@ -7241,9 +6767,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Advanced Processor Technologies"
-    ]
+    "fields": ["Advanced Processor Technologies"]
   },
   {
     "name": "Bijan Parsia",
@@ -7279,9 +6803,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Advanced Processor Technologies"
-    ]
+    "fields": ["Advanced Processor Technologies"]
   },
   {
     "name": "Luca Peres",
@@ -7289,9 +6811,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Neuromorphic Systems"
-    ]
+    "fields": ["Neuromorphic Systems"]
   },
   {
     "name": "Pavlos Petoumenos",
@@ -7299,9 +6819,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Advanced Processor Technologies"
-    ]
+    "fields": ["Advanced Processor Technologies"]
   },
   {
     "name": "Stephen Pettifer",
@@ -7309,9 +6827,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Ian Pratt-Hartmann",
@@ -7319,9 +6835,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Formal Methods"
-    ]
+    "fields": ["Formal Methods"]
   },
   {
     "name": "Oliver Rhodes",
@@ -7329,9 +6843,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Neuromorphic Systems"
-    ]
+    "fields": ["Neuromorphic Systems"]
   },
   {
     "name": "Omar Rivasplata",
@@ -7339,9 +6851,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Mara Ruta-Strungaru",
@@ -7349,9 +6859,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Nano-engineering and Spintronic Technologies"
-    ]
+    "fields": ["Nano-engineering and Spintronic Technologies"]
   },
   {
     "name": "Rizos Sakellariou",
@@ -7373,9 +6881,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Information Management"
-    ]
+    "fields": ["Information Management"]
   },
   {
     "name": "Uli Sattler",
@@ -7383,9 +6889,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Information Management"
-    ]
+    "fields": ["Information Management"]
   },
   {
     "name": "Andrea Schalk",
@@ -7393,9 +6897,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Formal Methods"
-    ]
+    "fields": ["Formal Methods"]
   },
   {
     "name": "Renate Schmidt",
@@ -7418,9 +6920,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Gaven Smith",
@@ -7428,9 +6928,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Stian Soiland-Reyes",
@@ -7451,9 +6949,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Natural Language Processing and Text Mining"
-    ]
+    "fields": ["Natural Language Processing and Text Mining"]
   },
   {
     "name": "Mingfei Sun",
@@ -7461,9 +6957,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Chris Taylor",
@@ -7485,9 +6979,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Nano-engineering and Spintronic Technologies"
-    ]
+    "fields": ["Nano-engineering and Spintronic Technologies"]
   },
   {
     "name": "Junichi Tsujii",
@@ -7495,9 +6987,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Natural Language Processing and Text Mining"
-    ]
+    "fields": ["Natural Language Processing and Text Mining"]
   },
   {
     "name": "André van Schaik",
@@ -7517,9 +7007,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Andrei Voronkov",
@@ -7527,9 +7015,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Formal Methods"
-    ]
+    "fields": ["Formal Methods"]
   },
   {
     "name": "Zhipeng Wang",
@@ -7537,9 +7023,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Dominik Winterer",
@@ -7547,9 +7031,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Systems and Software Security"
-    ]
+    "fields": ["Systems and Software Security"]
   },
   {
     "name": "Xiao-Jun Zeng",
@@ -7570,9 +7052,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Information Management"
-    ]
+    "fields": ["Information Management"]
   },
   {
     "name": "Liping Zhao",
@@ -7580,9 +7060,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Information Management"
-    ]
+    "fields": ["Information Management"]
   },
   {
     "name": "Philip Zhao",
@@ -7590,11 +7068,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Robotics",
-      "Control",
-      "Communications & AI"
-    ]
+    "fields": ["Robotics", "Control", "Communications & AI"]
   },
   {
     "name": "Hongpeng Zhou",
@@ -7602,9 +7076,7 @@
     "country": "United Kingdom",
     "institution": "University of Manchester",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning and Robotics"
-    ]
+    "fields": ["Machine Learning and Robotics"]
   },
   {
     "name": "Eamonn O’Neill",
@@ -7667,9 +7139,7 @@
     "country": "United Kingdom",
     "institution": "University of Bath",
     "department": "Computer Science",
-    "fields": [
-      "Brain Tumor Detection and Classification"
-    ]
+    "fields": ["Brain Tumor Detection and Classification"]
   },
   {
     "name": "Christopher Clarke",
@@ -7861,9 +7331,7 @@
     "country": "United Kingdom",
     "institution": "University of Bath",
     "department": "Computer Science",
-    "fields": [
-      "Polynomial and Algebraic Computation"
-    ]
+    "fields": ["Polynomial and Algebraic Computation"]
   },
   {
     "name": "Michael Yang",
@@ -7895,12 +7363,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "My Main Research Interests Are in",
-      "Temporal Graphs",
-      "And",
-      "Combinatorics on Words"
-    ]
+    "fields": ["Temporal Graphs", "And", "Combinatorics on Words"]
   },
   {
     "name": "Ozgur Akgun",
@@ -7922,9 +7385,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "Emphasising Democratic Participation and Mutual Learning"
-    ]
+    "fields": ["Emphasising Democratic Participation and Mutual Learning"]
   },
   {
     "name": "Dharini Balasubramaniam",
@@ -7947,25 +7408,9 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "I Am Interested in the Design",
-      "Use and Performance of Computer Communication Systems",
       "Computer Architecture",
-      "Protocols and Applications",
-      "Performance Analysis. I Have a Preference for Practical Work",
-      "Using Test-beds",
-      "I Like to Build and Break Things! at the Moment",
-      "ILNP",
-      "Energy",
-      "And",
-      "Health",
-      "Other Interests Include",
       "Privacy",
       "Cybersecurity",
-      "Various Systems-oriented Aspects of",
-      "QoS",
-      "TCP",
-      "IEEE 802.11 / WiFi",
-      "MANET & DTN",
       "Network Traffic and Congestion Control",
       "Software-Defined Networks and 5G",
       "Mobile Ad Hoc Networks",
@@ -7979,24 +7424,6 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "I Have a Longstanding Interest in Logics",
-      "And",
-      "More Recently",
-      "Their Application and Integration in Health Care",
-      "Reykjavik",
-      "Iceland",
-      "June 1-4",
-      "2016",
-      "Another Aspect I Am Working on",
-      "Frailty",
-      "An Increased Risk to Adverse Drug Reactions",
-      "In Another Project",
-      "UNISC",
-      "Brazil)",
-      "Overall",
-      "I Believe That Working Closely with Clinicians and Software Engineers",
-      "For More Informed Choice and Awareness of Treatment Options",
-      "Better Care and Impact on the Wellbeing of Patients",
       "Formal Methods in Verification",
       "Model-Driven Software Engineering Techniques",
       "Logic, Programming, and Type Systems"
@@ -8023,11 +7450,9 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "My Publications Can Be Found on",
       "PURE",
       "And",
       "Research Gate",
-      "My Main Area of Research Is in Programming Languages: Refactoring",
       "Parallelism",
       "Semantics",
       "Compilers",
@@ -8053,9 +7478,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "Personal Homepage"
-    ]
+    "fields": ["Personal Homepage"]
   },
   {
     "name": "Alan Dearle",
@@ -8110,9 +7533,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "Satellite Image Processing and Photogrammetry"
-    ]
+    "fields": ["Satellite Image Processing and Photogrammetry"]
   },
   {
     "name": "Ian Gent",
@@ -8135,9 +7556,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "AI in Cancer Detection"
-    ]
+    "fields": ["AI in Cancer Detection"]
   },
   {
     "name": "Tristan Henderson",
@@ -8146,7 +7565,6 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "I Am Interested in Understanding How People Use Networked Systems",
       "Wireless Networks",
       "Mobile Sensors",
       "Smartphones",
@@ -8162,11 +7580,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "My Research Interests Lie in Computational Combinatorics and Group Theory",
-      "Graph Theory",
-      "Permutation Classes and Formal Verification"
-    ]
+    "fields": ["Graph Theory", "Permutation Classes and Formal Verification"]
   },
   {
     "name": "Tom Kelsey",
@@ -8175,7 +7589,6 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "My Work Sits at the Intersection of Medicine",
       "Data Science",
       "Artificial Intelligence. Myresearch Spans Fertility Preservation",
       "Reproductive Endocrinology",
@@ -8190,23 +7603,6 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "I Was Involved in the ESRC-funded",
-      "Digitising Scotland",
-      "Project",
-      "With",
-      "Chris Dibben",
-      "Lee Williamson",
-      "And",
-      "Zhiqiang Feng",
-      "At Edinburgh",
-      "Alan Dearle",
-      "Özgür Akgün",
-      "In Computer Science at St Andrews. This Work Also Included",
-      "Eilidh Garrett",
-      "Alice Reid",
-      "At Cambridge",
-      "Peter Christen",
-      "At ANU",
       "Advanced Software Engineering Methodologies",
       "Logic, Programming, and Type Systems",
       "Model-Driven Software Engineering Techniques",
@@ -8220,9 +7616,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "Polynomial and Algebraic Computation"
-    ]
+    "fields": ["Polynomial and Algebraic Computation"]
   },
   {
     "name": "Lars Kotthoff",
@@ -8307,14 +7701,6 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "My Research Interests Are in Specifying",
-      "Validating",
-      "For Architectures Such As ARM",
-      "IBM POWER",
-      "RISC-V",
-      "For Example Working on Verification of Cache Protocols",
-      "Of High-level Parallel Algorithmic Skeletons",
-      "On Refactoring",
       "Logic, Programming, and Type Systems",
       "Parallel Computing and Optimization Techniques",
       "Distributed Systems and Fault Tolerance",
@@ -8328,9 +7714,7 @@
     "country": "United Kingdom",
     "institution": "University of St Andrews",
     "department": "Computer Science",
-    "fields": [
-      "Ultimately Improving the Performance of a Virtualised System"
-    ]
+    "fields": ["Ultimately Improving the Performance of a Virtualised System"]
   },
   {
     "name": "Miriam Sturdee",
@@ -8421,7 +7805,6 @@
     "institution": "University of St Andrews",
     "department": "Computer Science",
     "fields": [
-      "My Background Is in Formal Pure Mathematics",
       "In Abstract Algebra",
       "I Work on Developing General Algorithms Such As Vector Numeration",
       "On the Development of the",
@@ -8468,7 +7851,6 @@
     "department": "Computing Science",
     "fields": [
       "Research Statement",
-      "My Research Sits at the Intersection of",
       "Large-scale Distributed Computing",
       "Federated and Decentralised AI/ML",
       "And",
@@ -8480,15 +7862,12 @@
       "Systems for Scalable",
       "Trustworthy",
       "Intelligent Distributed Infrastructures",
-      "Across My Career",
-      "I Have Contributed to Distributed Machine Learning",
       "Federated Learning",
       "In-network Data Management",
       "Online Stochastic Optimisation",
       "Decentralised Predictive Analytics",
       "Data",
       "Decisions Can Be Distributed Across Complex",
-      "Dynamic",
       "Resource-constrained Environments While Preserving Scalability",
       "Robustness",
       "Privacy",
@@ -8506,16 +7885,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Sits at the Intersection of",
-      "Computing Education and Formal Methods",
-      "System Behaviour",
-      "Correctness",
-      "Within",
-      "Computing Education Research",
-      "Pedagogical Approaches for Teaching Algorithms",
-      "Alongside This Work",
-      "I Bring Over Twenty Years of Research Experience in",
-      "Formal Methods",
       "Communicating and Autonomous Systems",
       "Complex Socio-technical Systems",
       "Research Groups",
@@ -8530,29 +7899,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "I Am Currently Recruiting PhD Students!",
-      "Feel Free to",
-      "With Your CV",
-      "Transcripts and Your Research Interests!",
-      "YouTube",
-      "And",
-      "Github",
-      "CVAS Website",
-      "Cvas-ug.github.io",
-      "My Research Expertise Is in the Multidisciplinary Areas of Robotics",
-      "Machine Learning and Machine Perception. in Particular",
-      "My Research Interests Are",
-      "Robotics and AI in Advanced Manufacturing",
-      "Robotic Perception and Manipulation of Deformable Objects",
-      "Artificial Intelligence for Flexible Autonomous Robotic Systems",
-      "My Team and I Work with Dual-arm Robots",
-      "Robots Can Be Programmed to Learn to Control Their Actions",
-      "Respond to Events",
-      "Research Groups",
-      "Information",
-      "Data & Analysis"
-    ]
+    "fields": ["Data & Analysis"]
   },
   {
     "name": "Matthew Barr",
@@ -8633,8 +7980,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "More Information About My Research Can Be Found on the",
-      "AI4BioMed Lab",
       "Web Page",
       "Large Language Models (LLMs) and High-throughput Data (genomics",
       "Transcriptomics",
@@ -8673,7 +8018,6 @@
       "Human Aspects in SE",
       "Program Comprehension",
       "Data Analytics for SE",
-      "Further Details About My Research Are Available on My",
       "Research Groups",
       "Education & Practice"
     ]
@@ -8685,7 +8029,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Interests Are in the Broad Areas of",
       "Computer Architecture",
       "Computer Systems",
       "Compilers",
@@ -8707,24 +8050,8 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "Personal Site",
-      "Biography",
-      "Matthew Chalmers Is a Professor of Computer Science",
-      "Working in Human Computer Interaction",
-      "Active Badges",
-      "Especially Mobile and Ubiquitous Computing—most Recently",
       "Application Design and Infrastructure",
       "E.g. Establishing Seamful Design",
-      "£4M)",
-      "Statistically Modelling the Ways That Apps Are Used in Phones",
-      "Contextual Software (EP/F035586/1",
-      "£710K)",
-      "Pioneering ‘mass Participation’ in the Design of Ubicomp Software",
-      "Designing for the Social Sports Fan",
-      "(EP/H500138/1",
-      "Smart Tourism (SFC Horizon",
-      "£600K)",
-      "Research Interests",
       "Ubiquitous Computing",
       "Visualization",
       "Analysis and Ethics",
@@ -8742,10 +8069,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Glasgow Interactive Systems"
-    ]
+    "fields": ["Research Groups", "Glasgow Interactive Systems"]
   },
   {
     "name": "Quintin Cutts",
@@ -8766,7 +8090,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Interests Are in Programming Languages",
       "Concurrency",
       "Logic and Verification",
       "Adaptable and Resilient Concurrent and Distributed Systems",
@@ -8784,21 +8107,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "She Is Part of the",
-      "Information",
-      "Data & Analysis Section",
-      "Section",
-      "I Lead the",
-      "Biomedical AI and Imaging Lab",
-      "Which Specialises on Machine Learning Approaches to Analyse Medical Images",
-      "Computing Technologies for Healthcare Theme",
-      "EPSRC Centre for Doctoral Training in Diversity Led",
-      "Mission-driven Research",
-      "I Am Also Coordinating the",
-      "GWiCS",
-      "Glasgow Women in Computing",
-      "Group",
-      "My Interests Include",
       "Medical Image Computing",
       "Machine Learning",
       "Human Motion Analysis",
@@ -8872,11 +8180,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Information",
-      "Data & Analysis"
-    ]
+    "fields": ["Research Groups", "Information", "Data & Analysis"]
   },
   {
     "name": "Mary Ellen Foster",
@@ -8901,29 +8205,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "I Am Interested",
-      "Broadly Speaking",
-      "In the Design and Implementation of Functional Programming Languages",
-      "Practice Into Theory (giving Us the Power to Precisely Understand",
-      "Reason About",
-      "Build Upon Existing Programming Abstractions)",
-      "Programming Abstractions Make It Easier to Write Correct",
-      "More Concise",
-      "Often More Efficient Code. As an Example",
-      "My Work on Language-integrated Query Shows Benefits for",
-      "Curated Scientific Databases",
-      "My Work on",
-      "Temporal Language-integrated Query",
-      "Type Systems Provide Lightweight",
-      "Language-integrated Guarantees About Program Correctness. I Am Particularly Interested in",
-      "Behavioural",
-      "Type Systems That Give Strong Correctness Properties About Runtime Behaviour",
-      "Conformance to Communication Protocols and Deadlock-freedom",
-      "Whether It Is Correct. Just Because We Can Write Code",
-      "Faster",
-      "Does Not Mean We Should Stop Striving to Write",
-      "Better",
-      "My Current Main Research Focus Is on Mailbox Types",
       "Pat",
       "The First Programming Language with Support for Mailbox Types"
     ]
@@ -8965,7 +8246,6 @@
     "fields": [
       "Research Overview",
       "Communication Between Computers and Devices Across the Internet",
-      "My Other Research Interest Is Quantum Computing",
       "Research Groups",
       "Glasgow Systems",
       "Formal Analysis",
@@ -8978,12 +8258,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "My Interests Lie in the General Area of Algorithms",
-      "Research Groups",
-      "Formal Analysis",
-      "Theory & Algorithms"
-    ]
+    "fields": ["Research Groups", "Formal Analysis", "Theory & Algorithms"]
   },
   {
     "name": "Ali Gooya",
@@ -8992,15 +8267,12 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Interests Broadly Lie in Machine Learning",
+      "Machine Learning",
       "Computer Vision",
-      "Which Has Target Applications in Cancer and Cardiac Image Analysis",
       "Computer-aided Decision Support Systems",
       "Prediction and Marker Discovery",
       "Statistical Inference on Populations",
-      "Computational Anatomy",
-      "I Am Experienced in Creating Methodologically Innovative Frameworks",
-      "Often Involving Rigorous Mathematical Modelling"
+      "Computational Anatomy"
     ]
   },
   {
@@ -9014,7 +8286,6 @@
       "Sustainability Practices",
       "Agile Transformation",
       "Software Project Management",
-      "Software Engineering Education. My Work Is Human-centred",
       "Socio-technical"
     ]
   },
@@ -9024,10 +8295,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Glasgow Interactive Systems"
-    ]
+    "fields": ["Research Groups", "Glasgow Interactive Systems"]
   },
   {
     "name": "Paul Harvey",
@@ -9035,10 +8303,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Glasgow Systems"
-    ]
+    "fields": ["Research Groups", "Glasgow Systems"]
   },
   {
     "name": "Paul Henderson",
@@ -9046,9 +8311,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Probabilistic Machine Learning and 3D Computer Vision"
-    ]
+    "fields": ["Probabilistic Machine Learning and 3D Computer Vision"]
   },
   {
     "name": "Ilyena Hirskyj-Douglas",
@@ -9074,13 +8337,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Main Research Focuses on",
-      "Machine Learning",
-      "Based Approaches for Solving Problems in",
-      "Computer Vision",
-      "And",
-      "Computer Graphics",
-      "With the Main Focus on",
       "Analyzing and Modelling Human Data",
       "Human Activity Understanding",
       "Person Re-identification",
@@ -9096,10 +8352,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Glasgow Interactive Systems"
-    ]
+    "fields": ["Research Groups", "Glasgow Interactive Systems"]
   },
   {
     "name": "Joemon Jose",
@@ -9108,28 +8361,13 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "Personal Site",
-      "His Leads the",
-      "Laboratory for Generative AI Solutions for Information Retrieval Applications",
-      "His Research Interests Encompass All Aspects of Information Retrieval",
-      "Theory of Computation",
-      "Experimentation",
-      "Evaluation",
-      "Multimodal Large Language Models",
-      "Facial Expression Analysis",
-      "Conflict Detection in Social Media",
-      "Legal Prediction and Judgement Generation",
-      "AI-driven Information Discovery Systems",
-      "His Publications Are Available at",
-      "At the",
       "Research Groups",
       "Information",
       "Data & Analysis",
       "Information Retrieval and Search Behavior",
       "Recommender Systems and Techniques",
       "Image Retrieval and Classification Techniques",
-      "Video Analysis and Summarization",
-      "Topic Modeling"
+      "Video Analysis and Summarization"
     ]
   },
   {
@@ -9139,8 +8377,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "Main",
-      "Research Interests",
       "Pedagogy of Computer Programming",
       "Cognitive and Affective Aspects of Learning Programming",
       "Problem-solving and Reasoning",
@@ -9195,25 +8431,7 @@
       "Pervasive Computing and 5G Communication Security",
       "Internet of Things",
       "Urban Mobility",
-      "Trusted AI",
-      "IEEE World Technology Summit",
-      "Sapporo Japan",
-      "October 10",
-      "2026",
-      "The First Online International Conference on Sensor and Actuator Networks",
-      "July 9-10",
-      "21st IFIP Working Group 11.10 International Conference on",
-      "Critical Infrastructure Protection",
-      "Singapore",
-      "March 15-16",
-      "2027",
-      "IEEE International Workshop on Information Forensic and Security",
-      "Sendai",
-      "December 7-11",
-      "Perth",
-      "Western Australia",
-      "June 6-9",
-      "Research Groups"
+      "Trusted AI"
     ]
   },
   {
@@ -9223,9 +8441,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "I Work in a Diversity of Topics Within HCI",
-      "Privacy and Ubiquitous Computing. in Particular",
-      "I Am Active in the Fields of Eye Tracking",
       "Pervasive Displays",
       "Usable Security",
       "Usable Security and Privacy",
@@ -9234,8 +8449,6 @@
       "In VR",
       "Designing Gaze-based Systems",
       "Mobile Devices and Public Displays",
-      "You Can Learn More About My Research and Bio on",
-      "Research Groups",
       "Glasgow Interactive Systems",
       "Interactive and Immersive Displays",
       "User Authentication and Security Systems",
@@ -9251,7 +8464,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Focuses on the Intersection of Robotics",
       "Next Generation Communications & Networking",
       "Immersive Technologies",
       "Telerobotics and Autonomous Systems",
@@ -9335,11 +8547,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Glasgow Systems",
-      "Education & Practice"
-    ]
+    "fields": ["Research Groups", "Glasgow Systems", "Education & Practice"]
   },
   {
     "name": "Duncan Lowther",
@@ -9378,7 +8586,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Focuses on Efficient Yet Effective Retrieval",
       "Particularly Encapsulating Machine Learning or Deep Learning",
       "ECIR",
       "CIKM",
@@ -9428,17 +8635,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Interests Lie Mainly in the Field of",
-      "Algorithms and Complexity",
-      "I Am Most Interested in Designing Algorithms for Matching Problems",
-      "Which Involve Allocating Agents to Commodities (e.g",
-      "Junior Doctors to Hospitals",
-      "A Junior Doctor Might Have First",
-      "Second and Third-choice Hospitals",
-      "Etc.) or “cardinal Utilities” (e.g",
-      "More Specifically",
-      "My Research Interests Include",
-      "Matching Problems with and Without Preferences",
       "Algorithms for Applications of Matching Problems",
       "Kidney Exchange",
       "Allocation of Junior Doctors to Hospitals",
@@ -9463,10 +8659,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Education & Practice"
-    ]
+    "fields": ["Research Groups", "Education & Practice"]
   },
   {
     "name": "Richard McCreadie",
@@ -9492,31 +8685,9 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "I'm Interested in Solving Hard Combinatorial Problems in Practice",
-      "These Problems Should Take Exponential Time to Solve",
-      "But in Practice Algorithms Based Upon",
-      "Symbolic Artificial Intelligence Techniques",
-      "Like",
       "Constraint Programming",
-      "And",
       "Boolean Satisfiability",
-      "Empirical Algorithmics",
-      "Can We Use Empirical Algorithmics Techniques to",
-      "Design Better Algorithms",
-      "? for Example",
-      "Can We Measure What Solvers Are Doing During Search",
-      "Exploiting Parallel Hardware",
-      "Such As",
-      "Bit-parallelism",
-      "Multi-core Parallelism",
-      "High-Performance Computing",
-      "To Accelerate Algorithm Performance",
-      "Why Should We",
-      "Trust",
-      "Lives",
-      "Livelihoods",
-      "Without Human Oversight. However",
-      "We Know That Most Solvers Are Buggy"
+      "Empirical Algorithmics"
     ]
   },
   {
@@ -9525,18 +8696,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Sensitive Information",
-      "Fair Information Retrieval",
-      "I Was an Organiser of the",
-      "TREC",
-      "2021",
-      "And",
-      "2022 Fair Ranking Track",
-      "Further Information Is Available on My Personal Webpage",
-      "Here",
-      "My Google Scholar Profile"
-    ]
+    "fields": ["TREC"]
   },
   {
     "name": "Mark McGill",
@@ -9545,7 +8705,6 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Spans Work at the Intersection of XR",
       "Human-Computer Interaction",
       "The Anticipated Future of Spatial Computing",
       "Including",
@@ -9559,7 +8718,6 @@
       "Future Productivity Experiences",
       "The Benefits to Mobility and Ergonomics Posed by XR",
       "Freedom of Expression and More",
-      "My Work Has Involved Both Industry Partners (Logitech",
       "Bang & Olufsen",
       "EPSRC IAA",
       "Fore More Details on Talks",
@@ -9580,13 +8738,7 @@
       "From 2016 to 2021",
       "To Work on the Project",
       "Exploiting Realistic Graph Structure",
-      "Since October 2021",
-      "I My Research Has Been Funded by an EPSRC Fellowship",
       "Beyond One Solution in Combinatorial Optimisation",
-      "All",
-      "Good Solutions or",
-      "Failing That",
-      "I Also Work Extensively on Algorithms for Temporal Graphs",
       "Social Networks)",
       "Research Groups",
       "Formal Analysis",
@@ -9603,7 +8755,6 @@
       "Personal Site",
       "Formal Verification and Model Checking",
       "Robotics",
-      "Specifically My Research Interests Include",
       "Modelling and Verification",
       "Abstraction and Symmetry Reduction",
       "Combinatorics",
@@ -9620,10 +8771,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Education & Practice"
-    ]
+    "fields": ["Research Groups", "Education & Practice"]
   },
   {
     "name": "Roderick Murray-Smith",
@@ -9677,24 +8825,12 @@
     "department": "Computing Science",
     "fields": [
       "Security Protocols and Biological Systems",
-      "As Well As Techniques for Abstraction and Refinement",
       "Compositional Analysis and Using Game Theory",
       "PRISM",
       "Its Extension to Game-based Models",
       "PRISM-games",
       "Robotics",
       "Systems Biology and Quantum Cryptography",
-      "Together with",
-      "Marta Kwiatkowska",
-      "(University of Oxford) and",
-      "David Parker",
-      "(University of Birmingham) We Were Given the",
-      "2016 HVC Award",
-      "For \"the Invention",
-      "Simulation",
-      "More Generally",
-      "To Formal Verification\"",
-      "Find Out More on My",
       "Research Groups",
       "Formal Analysis",
       "Theory & Algorithms",
@@ -9712,17 +8848,14 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "I Am a Member of the",
       "Formal Analysis",
       "Theory and Algorithms",
-      "Research Group. My Interests Include",
       "Algorithms Design Using Graph Theory",
       "Stable Matchings",
       "Combinatorial Optimisation",
       "Computational Complexity",
       "Algorithm Engineering",
       "Experimentation",
-      "In Addition to My Research on Matching Problems",
       "Research Groups"
     ]
   },
@@ -9799,18 +8932,10 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "Very Broadly",
       "The Theoretical Efficiency of an Algorithm",
       "The Allocation of Student Doctors to Hospitals",
       "Regina",
       "Implementation of Existing Algorithms",
-      "Also Various User-interface and User-experience Updates",
-      "My Pet Research Projects Are Finding Graph Decompositions",
-      "Often Through Computing. in This",
-      "I Am Currently",
-      "Albeit Slowly",
-      "Working Away on the Oberwolfach Problem",
-      "To Aid Various Search Engines",
       "Parameterised Complexity and Fixed-parameter Tractability",
       "Graph Algorithms",
       "In Particular Colourings and Decompositions",
@@ -9864,11 +8989,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Information",
-      "Data & Analysis"
-    ]
+    "fields": ["Research Groups", "Information", "Data & Analysis"]
   },
   {
     "name": "Shahid Raza",
@@ -9906,7 +9027,6 @@
       "The Research Is Dwell Into",
       "Integrity",
       "Availability and Authentication of the Information for GPS",
-      "2)Light Wave Li-Fi for Positioning and Navigation",
       "Research Groups",
       "Glasgow Systems"
     ]
@@ -9964,7 +9084,6 @@
       "Software Support for Manycore Parallelism",
       "Edge Computing",
       "Find Out More on",
-      "My Personal Site",
       "Research Groups",
       "Glasgow Systems",
       "Parallel Computing and Optimization Techniques",
@@ -9980,10 +9099,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Education & Practice"
-    ]
+    "fields": ["Research Groups", "Education & Practice"]
   },
   {
     "name": "Tim Storer",
@@ -10028,10 +9144,7 @@
     "country": "United Kingdom",
     "institution": "University of Glasgow",
     "department": "Computing Science",
-    "fields": [
-      "Research Groups",
-      "Glasgow Systems"
-    ]
+    "fields": ["Research Groups", "Glasgow Systems"]
   },
   {
     "name": "Yutian Tang",
@@ -10061,16 +9174,12 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "My Research Interests Include",
-      "But Are Not Limited to",
       "Privacy",
       "Cybersecurity",
-      "Trust",
       "Personal Data Management",
       "Distributed Systems",
       "Blockchain and Recently",
       "Privacy in Federated Learning",
-      "My Full Publication List Can Be Found at",
       "Blockchain",
       "Federated Learning",
       "Further Information Can Be Found on My",
@@ -10109,15 +9218,8 @@
     "institution": "University of Glasgow",
     "department": "Computing Science",
     "fields": [
-      "Personal Site",
-      "Alessandro Vinciarelli Home Page",
-      "Research Overview",
-      "Biography",
-      "I Am Full Professor at the",
-      "School of Computing Science",
       "Associate Academic of the",
       "Institute of Neuroscience and Psychology",
-      "My Main Research Interest Is Social Signal Processing",
       "The Computing Domain Aimed at Modelling",
       "Personality or Conflict) From Nonverbal Behavioural Cues (e.g",
       "Videos) Captured with Multiple Sensors (e.g",
@@ -10129,11 +9231,6 @@
       "The Swiss National Science Foundation",
       "The Engineering and Physical Sciences Research Council",
       "The Data Lab",
-      "I Am the Co-founder of",
-      "Klewel",
-      "Scientific Advisor of Substrata",
-      "But Not Least",
-      "In Particular",
       "Emotion and Mood Recognition",
       "Speech Recognition and Synthesis",
       "Speech and Dialogue Systems",
@@ -10151,7 +9248,6 @@
       "Applications of Logics in Database Theory",
       "Verication",
       "Theory of Neural Networks",
-      "My Research Interests Include: Finite Model Theory",
       "Logic in Computer Science",
       "Logics for Dependence and Independence",
       "Modal Logics",
@@ -10285,9 +9381,7 @@
     "country": "United Kingdom",
     "institution": "University of Exeter",
     "department": "Computer Science",
-    "fields": [
-      "VLSI and Analog Circuit Testing"
-    ]
+    "fields": ["VLSI and Analog Circuit Testing"]
   },
   {
     "name": "Hang Dong",
@@ -10503,7 +9597,6 @@
     "institution": "University of Exeter",
     "department": "Computer Science",
     "fields": [
-      "My Research Focuses on",
       "Machine Perception and Intelligence",
       "Recent Research Efforts and Interests Are",
       "Infrared Target Detection Methodologies",
@@ -10542,9 +9635,7 @@
     "country": "United Kingdom",
     "institution": "University of Exeter",
     "department": "Computer Science",
-    "fields": [
-      "Topic Modeling"
-    ]
+    "fields": ["Topic Modeling"]
   },
   {
     "name": "Xujiong Ye",
@@ -10564,10 +9655,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Robotics",
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Robotics", "Human-Computer Interaction"]
   },
   {
     "name": "Ryan Adams",
@@ -10664,9 +9752,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Architecture"
-    ]
+    "fields": ["Computer Architecture"]
   },
   {
     "name": "Perry Cook",
@@ -10674,10 +9760,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Music and Audio Processing",
-      "Speech and Audio Processing"
-    ]
+    "fields": ["Music and Audio Processing", "Speech and Audio Processing"]
   },
   {
     "name": "Marcel Dall'Agnol",
@@ -10685,9 +9768,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Jia Deng",
@@ -10724,9 +9805,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Systems & Networking"
-    ]
+    "fields": ["Systems & Networking"]
   },
   {
     "name": "David Dobkin",
@@ -10749,9 +9828,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Benjamin Eysenbach",
@@ -10759,9 +9836,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning"
-    ]
+    "fields": ["Machine Learning"]
   },
   {
     "name": "Christiane Fellbaum",
@@ -10843,10 +9918,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Vision & Graphics"
-    ]
+    "fields": ["Machine Learning", "Vision & Graphics"]
   },
   {
     "name": "Tom Griffiths",
@@ -10854,9 +9926,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning"
-    ]
+    "fields": ["Machine Learning"]
   },
   {
     "name": "Aarti Gupta",
@@ -10891,9 +9961,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Felix Heide",
@@ -10971,9 +10039,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Programming Languages & Compilers"
-    ]
+    "fields": ["Programming Languages & Compilers"]
   },
   {
     "name": "Gillat Kol",
@@ -10981,9 +10047,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Aleksandra Korolova",
@@ -11005,9 +10069,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Brenden Lake",
@@ -11067,9 +10129,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Systems & Networking"
-    ]
+    "fields": ["Systems & Networking"]
   },
   {
     "name": "Alex Lombardi",
@@ -11077,10 +10137,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation",
-      "Quantum Computing"
-    ]
+    "fields": ["Theory of Computation", "Quantum Computing"]
   },
   {
     "name": "Margaret Martonosi",
@@ -11105,10 +10162,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Security & Privacy",
-      "Law & Public Policy"
-    ]
+    "fields": ["Security & Privacy", "Law & Public Policy"]
   },
   {
     "name": "Mae Milano",
@@ -11116,10 +10170,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Programming Languages & Compilers",
-      "Systems & Networking"
-    ]
+    "fields": ["Programming Languages & Compilers", "Systems & Networking"]
   },
   {
     "name": "Andrés Monroy-Hernández",
@@ -11141,10 +10192,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Robotics",
-      "Metaheuristic Optimization Algorithms Research"
-    ]
+    "fields": ["Robotics", "Metaheuristic Optimization Algorithms Research"]
   },
   {
     "name": "Karthik Narasimhan",
@@ -11182,9 +10230,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Systems & Networking"
-    ]
+    "fields": ["Systems & Networking"]
   },
   {
     "name": "Pedro Paredes",
@@ -11192,9 +10238,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Larry Peterson",
@@ -11216,9 +10260,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology"
-    ]
+    "fields": ["Computational Biology"]
   },
   {
     "name": "Vikram Ramaswamy",
@@ -11226,10 +10268,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Vision & Graphics"
-    ]
+    "fields": ["Machine Learning", "Vision & Graphics"]
   },
   {
     "name": "Ben Raphael",
@@ -11237,9 +10276,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology"
-    ]
+    "fields": ["Computational Biology"]
   },
   {
     "name": "Ran Raz",
@@ -11310,9 +10347,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning"
-    ]
+    "fields": ["Machine Learning"]
   },
   {
     "name": "Robert Sedgewick",
@@ -11332,10 +10367,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Computational Biology"
-    ]
+    "fields": ["Machine Learning", "Computational Biology"]
   },
   {
     "name": "Paul Seymour",
@@ -11355,9 +10387,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology"
-    ]
+    "fields": ["Computational Biology"]
   },
   {
     "name": "Ewin Tang",
@@ -11365,11 +10395,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Theory of Computation",
-      "Quantum Computing"
-    ]
+    "fields": ["Machine Learning", "Theory of Computation", "Quantum Computing"]
   },
   {
     "name": "Robert Tarjan",
@@ -11390,9 +10416,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology"
-    ]
+    "fields": ["Computational Biology"]
   },
   {
     "name": "David Walker",
@@ -11427,9 +10451,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Ellen Zhong",
@@ -11437,10 +10459,7 @@
     "country": "United States",
     "institution": "Princeton University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Computational Biology"
-    ]
+    "fields": ["Machine Learning", "Computational Biology"]
   },
   {
     "name": "Maneesh Agrawala",
@@ -11544,10 +10563,7 @@
     "country": "United States",
     "institution": "Stanford University",
     "department": "Computer Science",
-    "fields": [
-      "Bayesian Modeling and Causal Inference",
-      "Topic Modeling"
-    ]
+    "fields": ["Bayesian Modeling and Causal Inference", "Topic Modeling"]
   },
   {
     "name": "Leonidas Guibas",
@@ -11794,9 +10810,7 @@
     "country": "United States",
     "institution": "California Institute of Technology",
     "department": "Computing + Mathematical Sciences",
-    "fields": [
-      "Reinforcement Learning in Robotics"
-    ]
+    "fields": ["Reinforcement Learning in Robotics"]
   },
   {
     "name": "Babak Hassibi",
@@ -11804,9 +10818,7 @@
     "country": "United States",
     "institution": "California Institute of Technology",
     "department": "Computing + Mathematical Sciences",
-    "fields": [
-      "Sparse and Compressive Sensing Techniques"
-    ]
+    "fields": ["Sparse and Compressive Sensing Techniques"]
   },
   {
     "name": "Steven Low",
@@ -11825,9 +10837,7 @@
     "country": "United States",
     "institution": "California Institute of Technology",
     "department": "Computing + Mathematical Sciences",
-    "fields": [
-      "Formal Methods in Verification"
-    ]
+    "fields": ["Formal Methods in Verification"]
   },
   {
     "name": "Leonard J. Schulman",
@@ -11847,9 +10857,7 @@
     "country": "United States",
     "institution": "California Institute of Technology",
     "department": "Computing + Mathematical Sciences",
-    "fields": [
-      "Gaussian Processes and Bayesian Inference"
-    ]
+    "fields": ["Gaussian Processes and Bayesian Inference"]
   },
   {
     "name": "Joel A. Tropp",
@@ -11869,9 +10877,7 @@
     "country": "United States",
     "institution": "California Institute of Technology",
     "department": "Computing + Mathematical Sciences",
-    "fields": [
-      "Cloud Computing and Resource Management"
-    ]
+    "fields": ["Cloud Computing and Resource Management"]
   },
   {
     "name": "Erik Winfree",
@@ -11879,9 +10885,7 @@
     "country": "United States",
     "institution": "California Institute of Technology",
     "department": "Computing + Mathematical Sciences",
-    "fields": [
-      "Cellular Automata and Applications"
-    ]
+    "fields": ["Cellular Automata and Applications"]
   },
   {
     "name": "Yisong Yue",
@@ -12067,13 +11071,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Cryptography",
-      "Privacy",
-      "Law",
-      "Policy"
-    ]
+    "fields": ["Focus Areas", "Cryptography", "Privacy", "Law", "Policy"]
   },
   {
     "name": "Moon Duchin",
@@ -12128,11 +11126,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Quantum Computing",
-      "Theory of Computation"
-    ]
+    "fields": ["Focus Areas", "Quantum Computing", "Theory of Computation"]
   },
   {
     "name": "Ian Foster",
@@ -12311,11 +11305,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Human-Computer Interaction",
-      "Visualization"
-    ]
+    "fields": ["Focus Areas", "Human-Computer Interaction", "Visualization"]
   },
   {
     "name": "Gordon Kindlmann",
@@ -12408,11 +11398,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Software Reliability",
-      "Systems"
-    ]
+    "fields": ["Focus Areas", "Software Reliability", "Systems"]
   },
   {
     "name": "Michael Maire",
@@ -12420,11 +11406,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Computer Vision",
-      "Machine Learning"
-    ]
+    "fields": ["Focus Areas", "Computer Vision", "Machine Learning"]
   },
   {
     "name": "Hannah Morgan",
@@ -12471,11 +11453,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Formal Languages",
-      "Automata Theory"
-    ]
+    "fields": ["Focus Areas", "Formal Languages", "Automata Theory"]
   },
   {
     "name": "Lorenzo Orecchia",
@@ -12517,10 +11495,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Computational Complexity"
-    ]
+    "fields": ["Focus Areas", "Computational Complexity"]
   },
   {
     "name": "Haozhi Qi",
@@ -12556,11 +11531,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Discrete Mathematics",
-      "Theory of Computation"
-    ]
+    "fields": ["Focus Areas", "Discrete Mathematics", "Theory of Computation"]
   },
   {
     "name": "John H. Reppy",
@@ -12568,10 +11539,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Parallel and Concurrent Programming Languages"
-    ]
+    "fields": ["Focus Areas", "Parallel and Concurrent Programming Languages"]
   },
   {
     "name": "Anne Rogers",
@@ -12579,10 +11547,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Systems"
-    ]
+    "fields": ["Focus Areas", "Systems"]
   },
   {
     "name": "Lamont Kenneth Samuels",
@@ -12618,11 +11583,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Database Systems",
-      "Programming Languages"
-    ]
+    "fields": ["Focus Areas", "Database Systems", "Programming Languages"]
   },
   {
     "name": "Janos Simon",
@@ -12630,10 +11591,7 @@
     "country": "United States",
     "institution": "University of Chicago",
     "department": "Computer Science",
-    "fields": [
-      "Focus Areas",
-      "Theory of Computation"
-    ]
+    "fields": ["Focus Areas", "Theory of Computation"]
   },
   {
     "name": "Borja Sotomayor",
@@ -12854,9 +11812,7 @@
     "country": "United States",
     "institution": "University of Pennsylvania",
     "department": "Computer and Information Science",
-    "fields": [
-      "Medical Image Segmentation Techniques"
-    ]
+    "fields": ["Medical Image Segmentation Techniques"]
   },
   {
     "name": "Yasmin Kafai",
@@ -12864,9 +11820,7 @@
     "country": "United States",
     "institution": "University of Pennsylvania",
     "department": "Computer and Information Science",
-    "fields": [
-      "Teaching and Learning Programming"
-    ]
+    "fields": ["Teaching and Learning Programming"]
   },
   {
     "name": "Konrad Paul Kording",
@@ -12874,9 +11828,7 @@
     "country": "United States",
     "institution": "University of Pennsylvania",
     "department": "Computer and Information Science",
-    "fields": [
-      "Neural Networks and Applications"
-    ]
+    "fields": ["Neural Networks and Applications"]
   },
   {
     "name": "Vijay Kumar",
@@ -12884,9 +11836,7 @@
     "country": "United States",
     "institution": "University of Pennsylvania",
     "department": "Computer and Information Science",
-    "fields": [
-      "Metaheuristic Optimization Algorithms Research"
-    ]
+    "fields": ["Metaheuristic Optimization Algorithms Research"]
   },
   {
     "name": "Mark Y. Liberman",
@@ -12906,9 +11856,7 @@
     "country": "United States",
     "institution": "University of Pennsylvania",
     "department": "Computer and Information Science",
-    "fields": [
-      "Formal Methods in Verification"
-    ]
+    "fields": ["Formal Methods in Verification"]
   },
   {
     "name": "Alejandro Ribeiro",
@@ -12928,9 +11876,7 @@
     "country": "United States",
     "institution": "University of Pennsylvania",
     "department": "Computer and Information Science",
-    "fields": [
-      "Medical Image Segmentation Techniques"
-    ]
+    "fields": ["Medical Image Segmentation Techniques"]
   },
   {
     "name": "René Vidal",
@@ -12990,9 +11936,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Systems + Networking"
-    ]
+    "fields": ["Systems + Networking"]
   },
   {
     "name": "Yoav Artzi",
@@ -13000,10 +11944,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Natural Language Processing"
-    ]
+    "fields": ["Machine Learning", "Natural Language Processing"]
   },
   {
     "name": "Hadar Averbuch-Elor",
@@ -13011,10 +11952,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Graphics",
-      "Computer Vision"
-    ]
+    "fields": ["Computer Graphics", "Computer Vision"]
   },
   {
     "name": "Shiri Azenkot",
@@ -13022,9 +11960,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Human Interaction"
-    ]
+    "fields": ["Human Interaction"]
   },
   {
     "name": "Kavita Bala",
@@ -13146,9 +12082,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Tanzeem Choudhury",
@@ -13187,10 +12121,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Systems + Networking",
-      "Theory of Computation"
-    ]
+    "fields": ["Systems + Networking", "Theory of Computation"]
   },
   {
     "name": "Preston Culbertson",
@@ -13198,11 +12129,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Robotics"
-    ]
+    "fields": ["Artificial Intelligence", "Machine Learning", "Robotics"]
   },
   {
     "name": "Anil Damle",
@@ -13210,9 +12137,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Scientific Computing"
-    ]
+    "fields": ["Scientific Computing"]
   },
   {
     "name": "Cristian Danescu-Niculescu-Mizil",
@@ -13234,11 +12159,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Graphics",
-      "Human Interaction",
-      "Computer Vision"
-    ]
+    "fields": ["Computer Graphics", "Human Interaction", "Computer Vision"]
   },
   {
     "name": "Christopher De Sa",
@@ -13258,9 +12179,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Human Interaction"
-    ]
+    "fields": ["Human Interaction"]
   },
   {
     "name": "Saikat Dutta",
@@ -13268,10 +12187,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Programming Languages",
-      "Software Engineering"
-    ]
+    "fields": ["Programming Languages", "Software Engineering"]
   },
   {
     "name": "Matthew Eichhorn",
@@ -13279,10 +12195,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Causal Inference",
-      "Theory of Computation"
-    ]
+    "fields": ["Causal Inference", "Theory of Computation"]
   },
   {
     "name": "Ahmed El Alaoui",
@@ -13379,9 +12292,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Carla Gomes",
@@ -13406,9 +12317,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Natural Language Processing"
-    ]
+    "fields": ["Natural Language Processing"]
   },
   {
     "name": "Donald Greenberg",
@@ -13442,10 +12351,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Scientific Computing",
-      "Systems + Networking"
-    ]
+    "fields": ["Scientific Computing", "Systems + Networking"]
   },
   {
     "name": "François Guimbretière",
@@ -13466,11 +12372,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Computer Vision"
-    ]
+    "fields": ["Artificial Intelligence", "Machine Learning", "Computer Vision"]
   },
   {
     "name": "Haym Hirsh",
@@ -13478,10 +12380,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence",
-      "Machine Learning"
-    ]
+    "fields": ["Artificial Intelligence", "Machine Learning"]
   },
   {
     "name": "John Hopcroft",
@@ -13514,9 +12413,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Thorsten Joachims",
@@ -13556,10 +12453,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Cybersecurity",
-      "Systems + Networking"
-    ]
+    "fields": ["Cybersecurity", "Systems + Networking"]
   },
   {
     "name": "Malte F. Jung",
@@ -13583,10 +12477,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Theory of Computation"
-    ]
+    "fields": ["Machine Learning", "Theory of Computation"]
   },
   {
     "name": "Jon Kleinberg",
@@ -13612,10 +12503,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation",
-      "Complexity and Algorithms in Graphs"
-    ]
+    "fields": ["Theory of Computation", "Complexity and Algorithms in Graphs"]
   },
   {
     "name": "Allison Koenecke",
@@ -13636,10 +12524,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology",
-      "Scientific Computing"
-    ]
+    "fields": ["Computational Biology", "Scientific Computing"]
   },
   {
     "name": "Daniel Lee",
@@ -13673,9 +12558,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Software Engineering"
-    ]
+    "fields": ["Software Engineering"]
   },
   {
     "name": "Sorin Lerner",
@@ -13683,10 +12566,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence",
-      "Machine Learning"
-    ]
+    "fields": ["Artificial Intelligence", "Machine Learning"]
   },
   {
     "name": "Wei-Chiu Ma",
@@ -13694,10 +12574,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Scientific Computing",
-      "Computer Vision"
-    ]
+    "fields": ["Scientific Computing", "Computer Vision"]
   },
   {
     "name": "Steve Marschner",
@@ -13799,9 +12676,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Ubiquitous Computing"
-    ]
+    "fields": ["Ubiquitous Computing"]
   },
   {
     "name": "Andrew Owens",
@@ -13821,10 +12696,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Cybersecurity",
-      "Theory of Computation"
-    ]
+    "fields": ["Cybersecurity", "Theory of Computation"]
   },
   {
     "name": "Leah Perlmutter",
@@ -13832,9 +12704,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Human Interaction"
-    ]
+    "fields": ["Human Interaction"]
   },
   {
     "name": "Thijs Roumen",
@@ -13842,10 +12712,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction and Design",
-      "Fabrication"
-    ]
+    "fields": ["Human-Computer Interaction and Design", "Fabrication"]
   },
   {
     "name": "Mert Sabuncu",
@@ -13853,9 +12720,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Medical Image Segmentation Techniques"
-    ]
+    "fields": ["Medical Image Segmentation Techniques"]
   },
   {
     "name": "Adrian Sampson",
@@ -13863,10 +12728,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Architecture",
-      "Programming Languages"
-    ]
+    "fields": ["Computer Architecture", "Programming Languages"]
   },
   {
     "name": "Fred B. Schneider",
@@ -13971,9 +12833,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Systems + Networking"
-    ]
+    "fields": ["Systems + Networking"]
   },
   {
     "name": "Noah Snavely",
@@ -13981,11 +12841,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Graphics",
-      "Human Interaction",
-      "Computer Vision"
-    ]
+    "fields": ["Computer Graphics", "Human Interaction", "Computer Vision"]
   },
   {
     "name": "Nicholas Spooner",
@@ -13993,10 +12849,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Cybersecurity",
-      "Theory of Computation"
-    ]
+    "fields": ["Cybersecurity", "Theory of Computation"]
   },
   {
     "name": "Noah Stephens-Davidowitz",
@@ -14004,10 +12857,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Cybersecurity",
-      "Theory of Computation"
-    ]
+    "fields": ["Cybersecurity", "Theory of Computation"]
   },
   {
     "name": "Jennifer J. Sun",
@@ -14015,11 +12865,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Computer Vision"
-    ]
+    "fields": ["Artificial Intelligence", "Machine Learning", "Computer Vision"]
   },
   {
     "name": "Erasmo Tani",
@@ -14053,9 +12899,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Human-Robot Interaction"
-    ]
+    "fields": ["Human-Robot Interaction"]
   },
   {
     "name": "John Thickstun",
@@ -14075,9 +12919,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Database Systems"
-    ]
+    "fields": ["Database Systems"]
   },
   {
     "name": "Charles F. Van Loan",
@@ -14085,9 +12927,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Numerical Linear and Multilinear Algebra"
-    ]
+    "fields": ["Numerical Linear and Multilinear Algebra"]
   },
   {
     "name": "Robbert van Renesse",
@@ -14111,9 +12951,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Aditya Vashistha",
@@ -14121,11 +12959,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Artificial Intelligence",
-      "Human Interaction",
-      "Accessibility"
-    ]
+    "fields": ["Artificial Intelligence", "Human Interaction", "Accessibility"]
   },
   {
     "name": "Angelina Wang",
@@ -14146,9 +12980,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning in Healthcare"
-    ]
+    "fields": ["Machine Learning in Healthcare"]
   },
   {
     "name": "Hakim Weatherspoon",
@@ -14156,9 +12988,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Systems + Networking"
-    ]
+    "fields": ["Systems + Networking"]
   },
   {
     "name": "Kilian Weinberger",
@@ -14196,9 +13026,7 @@
     "country": "United States",
     "institution": "Cornell University",
     "department": "Computer Science",
-    "fields": [
-      "Human-Computer Interaction and Design"
-    ]
+    "fields": ["Human-Computer Interaction and Design"]
   },
   {
     "name": "Cheng Zhang",
@@ -14343,9 +13171,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Sarah Chasins",
@@ -14353,10 +13179,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Programming Systems",
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Programming Systems", "Human-Computer Interaction"]
   },
   {
     "name": "Jennifer Chayes",
@@ -14379,10 +13202,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence",
-      "Biosystems & Computational Biology"
-    ]
+    "fields": ["Artificial Intelligence", "Biosystems & Computational Biology"]
   },
   {
     "name": "Lijie Chen",
@@ -14390,9 +13210,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Alvin Cheung",
@@ -14400,10 +13218,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Database Management Systems",
-      "Programming Systems"
-    ]
+    "fields": ["Database Management Systems", "Programming Systems"]
   },
   {
     "name": "Henry Corrigan-Gibbs",
@@ -14423,10 +13238,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Database Management Systems",
-      "Operating Systems & Networking"
-    ]
+    "fields": ["Database Management Systems", "Operating Systems & Networking"]
   },
   {
     "name": "David E. Culler",
@@ -14482,9 +13294,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Anca Dragan",
@@ -14535,11 +13345,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Control",
-      "Intelligent Systems",
-      "Robotics"
-    ]
+    "fields": ["Control", "Intelligent Systems", "Robotics"]
   },
   {
     "name": "Richard J. Fateman",
@@ -14547,10 +13353,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence",
-      "Scientific Computing"
-    ]
+    "fields": ["Artificial Intelligence", "Scientific Computing"]
   },
   {
     "name": "Jerome A. Feldman",
@@ -14570,9 +13373,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Computer Architecture & Engineering"
-    ]
+    "fields": ["Computer Architecture & Engineering"]
   },
   {
     "name": "Armando Fox",
@@ -14595,9 +13396,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Biosystems & Computational Biology"
-    ]
+    "fields": ["Biosystems & Computational Biology"]
   },
   {
     "name": "Sanjam Garg",
@@ -14605,10 +13404,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation",
-      "Cybersecurity"
-    ]
+    "fields": ["Theory of Computation", "Cybersecurity"]
   },
   {
     "name": "Ali Ghodsi",
@@ -14616,10 +13412,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Database Management Systems",
-      "Operating Systems & Networking"
-    ]
+    "fields": ["Database Management Systems", "Operating Systems & Networking"]
   },
   {
     "name": "Ken Goldberg",
@@ -14702,10 +13495,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence",
-      "Theory of Computation"
-    ]
+    "fields": ["Artificial Intelligence", "Theory of Computation"]
   },
   {
     "name": "Björn Hartmann",
@@ -14763,10 +13553,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Programming Systems",
-      "Scientific Computing"
-    ]
+    "fields": ["Programming Systems", "Scientific Computing"]
   },
   {
     "name": "Nilah Ioannidis",
@@ -14774,10 +13561,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Biosystems & Computational Biology",
-      "Artificial Intelligence"
-    ]
+    "fields": ["Biosystems & Computational Biology", "Artificial Intelligence"]
   },
   {
     "name": "Rishabh Iyer",
@@ -14797,10 +13581,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Operating Systems & Networking",
-      "Cybersecurity"
-    ]
+    "fields": ["Operating Systems & Networking", "Cybersecurity"]
   },
   {
     "name": "William M. Kahan",
@@ -14808,10 +13589,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Computer Architecture & Engineering",
-      "Scientific Computing"
-    ]
+    "fields": ["Computer Architecture & Engineering", "Scientific Computing"]
   },
   {
     "name": "Angjoo Kanazawa",
@@ -14819,10 +13597,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence",
-      "Computer Graphics"
-    ]
+    "fields": ["Artificial Intelligence", "Computer Graphics"]
   },
   {
     "name": "Richard M. Karp",
@@ -14890,10 +13665,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence",
-      "Scientific Computing"
-    ]
+    "fields": ["Artificial Intelligence", "Scientific Computing"]
   },
   {
     "name": "John D. Kubiatowicz",
@@ -14917,10 +13689,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence",
-      "Theory of Computation"
-    ]
+    "fields": ["Artificial Intelligence", "Theory of Computation"]
   },
   {
     "name": "Sergey Levine",
@@ -14944,10 +13713,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Biosystems & Computational Biology",
-      "Artificial Intelligence"
-    ]
+    "fields": ["Biosystems & Computational Biology", "Artificial Intelligence"]
   },
   {
     "name": "Sewon Min",
@@ -14955,9 +13721,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Jelani Nelson",
@@ -14965,10 +13729,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation",
-      "Database Management Systems"
-    ]
+    "fields": ["Theory of Computation", "Database Management Systems"]
   },
   {
     "name": "Narges Norouzi",
@@ -14976,9 +13737,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "James O'Brien",
@@ -14999,10 +13758,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Biosystems & Computational Biology",
-      "Theory of Computation"
-    ]
+    "fields": ["Biosystems & Computational Biology", "Theory of Computation"]
   },
   {
     "name": "Aditya Parameswaran",
@@ -15033,9 +13789,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Vern Paxson",
@@ -15059,9 +13813,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Raluca Ada Popa",
@@ -15069,10 +13821,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Operating Systems & Networking",
-      "Cybersecurity"
-    ]
+    "fields": ["Operating Systems & Networking", "Cybersecurity"]
   },
   {
     "name": "Prasad Raghavendra",
@@ -15080,9 +13829,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Satish Rao",
@@ -15090,10 +13837,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Biosystems & Computational Biology",
-      "Theory of Computation"
-    ]
+    "fields": ["Biosystems & Computational Biology", "Theory of Computation"]
   },
   {
     "name": "Sylvia Ratnasamy",
@@ -15101,9 +13845,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Operating Systems & Networking"
-    ]
+    "fields": ["Operating Systems & Networking"]
   },
   {
     "name": "Stuart J. Russell",
@@ -15130,9 +13872,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Human-Computer Interaction"
-    ]
+    "fields": ["Human-Computer Interaction"]
   },
   {
     "name": "Koushik Sen",
@@ -15217,9 +13957,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Alan J. Smith",
@@ -15297,9 +14035,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Avishay Tal",
@@ -15307,9 +14043,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Claire Tomlin",
@@ -15332,10 +14066,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation",
-      "Cybersecurity"
-    ]
+    "fields": ["Theory of Computation", "Cybersecurity"]
   },
   {
     "name": "Allon Wagner",
@@ -15343,10 +14074,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Biosystems & Computational Biology",
-      "Artificial Intelligence"
-    ]
+    "fields": ["Biosystems & Computational Biology", "Artificial Intelligence"]
   },
   {
     "name": "David Wagner",
@@ -15382,9 +14110,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Computer Architecture & Engineering"
-    ]
+    "fields": ["Computer Architecture & Engineering"]
   },
   {
     "name": "Max Willsey",
@@ -15392,9 +14118,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Programming Systems"
-    ]
+    "fields": ["Programming Systems"]
   },
   {
     "name": "John Wright",
@@ -15402,9 +14126,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Theory of Computation"
-    ]
+    "fields": ["Theory of Computation"]
   },
   {
     "name": "Adam Yala",
@@ -15412,9 +14134,7 @@
     "country": "United States",
     "institution": "University of California, Berkeley",
     "department": "Electrical Engineering and Computer Sciences (CS)",
-    "fields": [
-      "Artificial Intelligence"
-    ]
+    "fields": ["Artificial Intelligence"]
   },
   {
     "name": "Katherine A. Yelick",
@@ -15547,9 +14267,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Genomics and Machine Learning"
-    ]
+    "fields": ["Genomics and Machine Learning"]
   },
   {
     "name": "Homanga Bharadhwaj",
@@ -15582,11 +14300,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Algorithms",
-      "Healthcare Applications"
-    ]
+    "fields": ["Machine Learning", "Algorithms", "Healthcare Applications"]
   },
   {
     "name": "Randal Burns",
@@ -15610,9 +14324,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Security and Privacy of Machine Learning"
-    ]
+    "fields": ["Security and Privacy of Machine Learning"]
   },
   {
     "name": "Uthsav Chitra",
@@ -15620,11 +14332,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology",
-      "Genomics",
-      "Machine Learning"
-    ]
+    "fields": ["Computational Biology", "Genomics", "Machine Learning"]
   },
   {
     "name": "Nicolas Christianson",
@@ -15646,9 +14354,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Databases and Distributed Systems"
-    ]
+    "fields": ["Databases and Distributed Systems"]
   },
   {
     "name": "Anton Dahbura",
@@ -15671,9 +14377,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Department of Computer Science"
-    ]
+    "fields": ["Department of Computer Science"]
   },
   {
     "name": "Michael Dinitz",
@@ -15681,10 +14385,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Theory of Computation",
-      "Algorithms"
-    ]
+    "fields": ["Theory of Computation", "Algorithms"]
   },
   {
     "name": "Mark Dredze",
@@ -15744,9 +14445,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Department of Computer Science"
-    ]
+    "fields": ["Department of Computer Science"]
   },
   {
     "name": "Kristina Gligorić",
@@ -15766,10 +14465,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Cryptography",
-      "Cybersecurity"
-    ]
+    "fields": ["Cryptography", "Cybersecurity"]
   },
   {
     "name": "Susan Hohenberger-Waters",
@@ -15777,10 +14473,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Cryptography",
-      "Cybersecurity"
-    ]
+    "fields": ["Cryptography", "Cybersecurity"]
   },
   {
     "name": "David Hovemeyer",
@@ -15788,9 +14481,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Science Education"
-    ]
+    "fields": ["Computer Science Education"]
   },
   {
     "name": "Abhishek Jain",
@@ -15798,12 +14489,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Cryptography",
-      "Cybersecurity",
-      "Privacy",
-      "Blockchain"
-    ]
+    "fields": ["Cryptography", "Cybersecurity", "Privacy", "Blockchain"]
   },
   {
     "name": "Krishna Murthy Jatavallabhula",
@@ -15811,11 +14497,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Robotics",
-      "Computer Vision",
-      "Machine Learning"
-    ]
+    "fields": ["Robotics", "Computer Vision", "Machine Learning"]
   },
   {
     "name": "Peter Kazanzides",
@@ -15894,11 +14576,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Bioinformatics",
-      "Computational Biology",
-      "Genomics"
-    ]
+    "fields": ["Bioinformatics", "Computational Biology", "Genomics"]
   },
   {
     "name": "Ben Langmead",
@@ -15945,10 +14623,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Neurosymbolic Programming",
-      "AI4Code"
-    ]
+    "fields": ["Neurosymbolic Programming", "AI4Code"]
   },
   {
     "name": "Tom Lippincott",
@@ -15996,11 +14671,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Internet Measurement",
-      "5G Security",
-      "Computer Networks"
-    ]
+    "fields": ["Internet Measurement", "5G Security", "Computer Networks"]
   },
   {
     "name": "Stephanie Milani",
@@ -16022,10 +14693,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Artificial Intelligence"
-    ]
+    "fields": ["Machine Learning", "Artificial Intelligence"]
   },
   {
     "name": "Michael Oberst",
@@ -16033,10 +14701,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Causal Inference",
-      "Machine Learning"
-    ]
+    "fields": ["Causal Inference", "Machine Learning"]
   },
   {
     "name": "Adam Phillippy",
@@ -16044,11 +14709,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Bioinformatics",
-      "Computational Biology",
-      "Genomics"
-    ]
+    "fields": ["Bioinformatics", "Computational Biology", "Genomics"]
   },
   {
     "name": "Tiziano Piccardi",
@@ -16155,9 +14816,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Department of Computer Science"
-    ]
+    "fields": ["Department of Computer Science"]
   },
   {
     "name": "Patricio Simari",
@@ -16179,10 +14838,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Programming Languages",
-      "Formal Methods"
-    ]
+    "fields": ["Programming Languages", "Formal Methods"]
   },
   {
     "name": "Jessica Sorrell",
@@ -16308,10 +14964,7 @@
     "country": "United States",
     "institution": "Johns Hopkins University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Networks",
-      "Mobile Computing"
-    ]
+    "fields": ["Computer Networks", "Mobile Computing"]
   },
   {
     "name": "Zongwei Zhou",
@@ -16450,11 +15103,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Pattern Recognition",
-      "Data Mining"
-    ]
+    "fields": ["Machine Learning", "Pattern Recognition", "Data Mining"]
   },
   {
     "name": "Luca Carloni",
@@ -16521,11 +15170,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Robotics",
-      "Planning",
-      "Reinforcement Learning"
-    ]
+    "fields": ["Robotics", "Planning", "Reinforcement Learning"]
   },
   {
     "name": "Eleni Drinea",
@@ -16635,11 +15280,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Algorithmic Statistics",
-      "Machine Learning",
-      "Privacy"
-    ]
+    "fields": ["Algorithmic Statistics", "Machine Learning", "Privacy"]
   },
   {
     "name": "Suman Jana",
@@ -16691,11 +15332,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Machine Learning",
-      "Computational Biology",
-      "Genomics"
-    ]
+    "fields": ["Machine Learning", "Computational Biology", "Genomics"]
   },
   {
     "name": "Jae Woo Lee",
@@ -16716,11 +15353,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Robotics",
-      "Computer Vision",
-      "Machine Learning"
-    ]
+    "fields": ["Robotics", "Computer Vision", "Machine Learning"]
   },
   {
     "name": "Tal G Malkin",
@@ -16820,11 +15453,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Computational Biology",
-      "Genomics",
-      "Bioinformatics"
-    ]
+    "fields": ["Computational Biology", "Genomics", "Bioinformatics"]
   },
   {
     "name": "Toniann Pitassi",
@@ -16916,10 +15545,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Geometry Processing",
-      "Computer Graphics"
-    ]
+    "fields": ["Geometry Processing", "Computer Graphics"]
   },
   {
     "name": "Rocco A. Servedio",
@@ -17049,12 +15675,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Computer Vision",
-      "Machine Learning",
-      "Robotics",
-      "Perception"
-    ]
+    "fields": ["Computer Vision", "Machine Learning", "Robotics", "Perception"]
   },
   {
     "name": "Zishen Wan",
@@ -17159,11 +15780,7 @@
     "country": "United States",
     "institution": "Columbia University",
     "department": "Computer Science",
-    "fields": [
-      "Quantum Computing",
-      "Computational Complexity",
-      "Cryptography"
-    ]
+    "fields": ["Quantum Computing", "Computational Complexity", "Cryptography"]
   },
   {
     "name": "Zhuo Zhang",
