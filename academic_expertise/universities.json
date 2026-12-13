@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Middle East Technical University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Istanbul Technical University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Izmir Institute of Technology",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Boğaziçi University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Sabancı Üniversitesi",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Bilkent University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Hacettepe University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "TOBB University of Economics and Technology",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Gebze Technical University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Yıldız Technical University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Dokuz Eylül University",
+    "country": "Turkey",
+    "country_code": "TR"
+  },
+  {
+    "name": "Imperial College London",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Oxford",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Sheffield",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "King's College London",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Nottingham",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Manchester",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Bath",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of St Andrews",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Glasgow",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "University of Exeter",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  {
+    "name": "Princeton University",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "Stanford University",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "Harvard University",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "California Institute of Technology",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "University of Chicago",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "University of Pennsylvania",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "Cornell University",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "University of California, Berkeley",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "Yale University",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "Johns Hopkins University",
+    "country": "United States",
+    "country_code": "US"
+  },
+  {
+    "name": "Columbia University",
+    "country": "United States",
+    "country_code": "US"
+  }
+]

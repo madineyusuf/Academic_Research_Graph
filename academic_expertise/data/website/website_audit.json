@@ -1,0 +1,1302 @@
+[
+  {
+    "university": "Middle East Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://ceng.metu.edu.tr/en/node/17",
+    "records": 26,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 26,
+    "with_fields": 25,
+    "with_profile_url": 26,
+    "pages_fetched": 1,
+    "profiles_fetched": 0,
+    "attempts": [
+      {
+        "url": "https://ceng.metu.edu.tr/en/node/17",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 26
+      }
+    ],
+    "duration_seconds": 2.0,
+    "finished_at": "2026-12-11T14:11:59+00:00"
+  },
+  {
+    "university": "Istanbul Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://bm.itu.edu.tr/en/staff/department-members",
+    "records": 33,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 0,
+    "with_fields": 27,
+    "with_profile_url": 31,
+    "pages_fetched": 1,
+    "profiles_fetched": 31,
+    "attempts": [
+      {
+        "url": "https://bm.itu.edu.tr/en/staff/department-members",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 2
+      },
+      {
+        "url": "https://bm.itu.edu.tr/en/staff/department-members",
+        "method": "playwright",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 33
+      }
+    ],
+    "duration_seconds": 40.8,
+    "finished_at": "2026-12-11T14:12:40+00:00"
+  },
+  {
+    "university": "Izmir Institute of Technology",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://ceng.iyte.edu.tr/people/",
+    "records": 23,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 17,
+    "with_fields": 1,
+    "with_profile_url": 23,
+    "pages_fetched": 1,
+    "profiles_fetched": 23,
+    "attempts": [
+      {
+        "url": "https://ceng.iyte.edu.tr/people/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 23
+      }
+    ],
+    "duration_seconds": 53.8,
+    "finished_at": "2026-12-12T13:45:41+00:00"
+  },
+  {
+    "university": "Boğaziçi University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cmpe.bogazici.edu.tr/people/faculty",
+    "records": 30,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 26,
+    "with_fields": 0,
+    "with_profile_url": 21,
+    "pages_fetched": 1,
+    "profiles_fetched": 21,
+    "attempts": [
+      {
+        "url": "https://www.cmpe.bogazici.edu.tr/people/faculty",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 30
+      }
+    ],
+    "duration_seconds": 16.6,
+    "finished_at": "2026-12-11T14:13:03+00:00"
+  },
+  {
+    "university": "Sabancı Üniversitesi",
+    "country": "Turkey",
+    "department": "Computer Science and Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://cs.sabanciuniv.edu/en/people/faculty",
+    "records": 18,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 1,
+    "with_fields": 18,
+    "with_profile_url": 18,
+    "pages_fetched": 1,
+    "profiles_fetched": 17,
+    "attempts": [
+      {
+        "url": "https://cs.sabanciuniv.edu/en/people/faculty",
+        "method": "playwright",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 18
+      }
+    ],
+    "duration_seconds": 28.1,
+    "finished_at": "2026-12-12T16:17:40+00:00"
+  },
+  {
+    "university": "Bilkent University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://catalog.bilkent.edu.tr/dep/df11.html",
+    "records": 25,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 25,
+    "with_fields": 25,
+    "with_profile_url": 25,
+    "pages_fetched": 1,
+    "profiles_fetched": 0,
+    "attempts": [
+      {
+        "url": "https://catalog.bilkent.edu.tr/dep/df11.html",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 25
+      }
+    ],
+    "duration_seconds": 0.7,
+    "finished_at": "2026-12-11T14:13:22+00:00"
+  },
+  {
+    "university": "Hacettepe University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://cs.hacettepe.edu.tr/_sub_pages/faculty_members.html",
+    "records": 29,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 29,
+    "with_fields": 28,
+    "with_profile_url": 26,
+    "pages_fetched": 1,
+    "profiles_fetched": 2,
+    "attempts": [
+      {
+        "url": "https://cs.hacettepe.edu.tr/_sub_pages/faculty_members.html",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 29
+      }
+    ],
+    "duration_seconds": 2.8,
+    "finished_at": "2026-12-11T14:13:25+00:00"
+  },
+  {
+    "university": "TOBB University of Economics and Technology",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro",
+    "records": 14,
+    "records_found_but_rejected": 0,
+    "expected_min": 10,
+    "with_title": 7,
+    "with_fields": 14,
+    "with_profile_url": 11,
+    "pages_fetched": 1,
+    "profiles_fetched": 1,
+    "attempts": [
+      {
+        "url": "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 14
+      }
+    ],
+    "duration_seconds": 61.3,
+    "finished_at": "2026-12-12T13:46:43+00:00"
+  },
+  {
+    "university": "Gebze Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.gtu.edu.tr/en/kategori/98/12/display.aspx",
+    "records": 9,
+    "records_found_but_rejected": 0,
+    "expected_min": 8,
+    "with_title": 9,
+    "with_fields": 9,
+    "with_profile_url": 9,
+    "pages_fetched": 1,
+    "profiles_fetched": 0,
+    "attempts": [
+      {
+        "url": "https://www.gtu.edu.tr/en/kategori/98/12/display.aspx",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 9
+      }
+    ],
+    "duration_seconds": 1.1,
+    "finished_at": "2026-12-12T16:17:41+00:00"
+  },
+  {
+    "university": "Yıldız Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://ce.yildiz.edu.tr/genel-sayfa/tr/6101bdc16e7d0a23894f3bf2/akademik-personel",
+    "records": 41,
+    "records_found_but_rejected": 0,
+    "expected_min": 15,
+    "with_title": 18,
+    "with_fields": 39,
+    "with_profile_url": 38,
+    "pages_fetched": 1,
+    "profiles_fetched": 20,
+    "attempts": [
+      {
+        "url": "https://ce.yildiz.edu.tr/genel-sayfa/tr/6101bdc16e7d0a23894f3bf2/akademik-personel",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 41
+      }
+    ],
+    "duration_seconds": 16.0,
+    "finished_at": "2026-12-12T13:47:16+00:00"
+  },
+  {
+    "university": "Dokuz Eylül University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://ceng.deu.edu.tr/ogretim-uyeleri/",
+    "records": 16,
+    "records_found_but_rejected": 0,
+    "expected_min": 12,
+    "with_title": 9,
+    "with_fields": 16,
+    "with_profile_url": 16,
+    "pages_fetched": 1,
+    "profiles_fetched": 7,
+    "attempts": [
+      {
+        "url": "https://ceng.deu.edu.tr/ogretim-uyeleri/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 16
+      }
+    ],
+    "duration_seconds": 9.6,
+    "finished_at": "2026-12-13T07:51:04+00:00"
+  },
+  {
+    "university": "Imperial College London",
+    "country": "United Kingdom",
+    "department": "Computing",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.imperial.ac.uk/computing/people/academic-staff/",
+    "records": 72,
+    "records_found_but_rejected": 0,
+    "expected_min": 50,
+    "with_title": 72,
+    "with_fields": 69,
+    "with_profile_url": 68,
+    "pages_fetched": 1,
+    "profiles_fetched": 1,
+    "attempts": [
+      {
+        "url": "https://www.imperial.ac.uk/computing/people/academic-staff/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 72
+      }
+    ],
+    "duration_seconds": 1.8,
+    "finished_at": "2026-12-12T13:47:18+00:00"
+  },
+  {
+    "university": "University of Oxford",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.ox.ac.uk/people/faculty.html",
+    "records": 78,
+    "records_found_but_rejected": 0,
+    "expected_min": 50,
+    "with_title": 78,
+    "with_fields": 53,
+    "with_profile_url": 78,
+    "pages_fetched": 1,
+    "profiles_fetched": 78,
+    "attempts": [
+      {
+        "url": "https://www.cs.ox.ac.uk/people/faculty.html",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 78
+      }
+    ],
+    "duration_seconds": 56.0,
+    "finished_at": "2026-12-11T14:14:55+00:00"
+  },
+  {
+    "university": "University of Cambridge",
+    "country": "United Kingdom",
+    "department": "Computer Science and Technology",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cst.cam.ac.uk/people/directory/faculty",
+    "records": 53,
+    "records_found_but_rejected": 0,
+    "expected_min": 40,
+    "with_title": 9,
+    "with_fields": 17,
+    "with_profile_url": 53,
+    "pages_fetched": 1,
+    "profiles_fetched": 53,
+    "attempts": [
+      {
+        "url": "https://www.cst.cam.ac.uk/people/directory/faculty",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 53
+      }
+    ],
+    "duration_seconds": 39.8,
+    "finished_at": "2026-12-11T14:15:35+00:00"
+  },
+  {
+    "university": "University of Sheffield",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.sheffield.ac.uk/cs/people/academic",
+    "records": 71,
+    "records_found_but_rejected": 0,
+    "expected_min": 50,
+    "with_title": 68,
+    "with_fields": 67,
+    "with_profile_url": 71,
+    "pages_fetched": 1,
+    "profiles_fetched": 17,
+    "attempts": [
+      {
+        "url": "https://www.sheffield.ac.uk/cs/people/academic",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 74
+      }
+    ],
+    "duration_seconds": 13.1,
+    "finished_at": "2026-12-12T13:47:31+00:00"
+  },
+  {
+    "university": "King's College London",
+    "country": "United Kingdom",
+    "department": "Informatics",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.kcl.ac.uk/informatics/about/people",
+    "records": 238,
+    "records_found_but_rejected": 0,
+    "expected_min": 60,
+    "with_title": 115,
+    "with_fields": 137,
+    "with_profile_url": 238,
+    "pages_fetched": 24,
+    "profiles_fetched": 150,
+    "attempts": [
+      {
+        "url": "https://www.kcl.ac.uk/informatics/about/people",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=2",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=3",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=4",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=5",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=6",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=7",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=8",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 9
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=9",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 10
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=10",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=11",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=12",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=13",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=14",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=15",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=16",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=17",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=18",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=19",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=20",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=21",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=22",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 12
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=23",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 11
+      },
+      {
+        "url": "http://www.kcl.ac.uk/informatics/about/people.aspx?page=24",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 2
+      }
+    ],
+    "duration_seconds": 4376.9,
+    "finished_at": "2026-12-11T15:28:59+00:00"
+  },
+  {
+    "university": "University of Nottingham",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.nottingham.ac.uk/computerscience/people/index.aspx",
+    "records": 119,
+    "records_found_but_rejected": 0,
+    "expected_min": 50,
+    "with_title": 116,
+    "with_fields": 43,
+    "with_profile_url": 119,
+    "pages_fetched": 1,
+    "profiles_fetched": 119,
+    "attempts": [
+      {
+        "url": "https://www.nottingham.ac.uk/computerscience/people/index.aspx",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 120
+      }
+    ],
+    "duration_seconds": 86.7,
+    "finished_at": "2026-12-12T16:19:08+00:00"
+  },
+  {
+    "university": "University of Manchester",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.manchester.ac.uk/about/people/academic-and-research-staff/",
+    "records": 97,
+    "records_found_but_rejected": 0,
+    "expected_min": 60,
+    "with_title": 96,
+    "with_fields": 84,
+    "with_profile_url": 92,
+    "pages_fetched": 1,
+    "profiles_fetched": 9,
+    "attempts": [
+      {
+        "url": "https://www.cs.manchester.ac.uk/about/people/academic-and-research-staff/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 97
+      }
+    ],
+    "duration_seconds": 7.2,
+    "finished_at": "2026-12-12T13:47:39+00:00"
+  },
+  {
+    "university": "University of Bath",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.bath.ac.uk/teams/department-of-computer-science-academic-staff/",
+    "records": 64,
+    "records_found_but_rejected": 0,
+    "expected_min": 40,
+    "with_title": 64,
+    "with_fields": 0,
+    "with_profile_url": 64,
+    "pages_fetched": 1,
+    "profiles_fetched": 64,
+    "attempts": [
+      {
+        "url": "https://www.bath.ac.uk/teams/department-of-computer-science-academic-staff/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 64
+      }
+    ],
+    "duration_seconds": 45.7,
+    "finished_at": "2026-12-12T13:48:24+00:00"
+  },
+  {
+    "university": "University of St Andrews",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.st-andrews.ac.uk/computer-science/people/",
+    "records": 69,
+    "records_found_but_rejected": 0,
+    "expected_min": 30,
+    "with_title": 69,
+    "with_fields": 25,
+    "with_profile_url": 58,
+    "pages_fetched": 1,
+    "profiles_fetched": 58,
+    "attempts": [
+      {
+        "url": "https://www.st-andrews.ac.uk/computer-science/people/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 131
+      }
+    ],
+    "duration_seconds": 44.0,
+    "finished_at": "2026-12-12T13:49:08+00:00"
+  },
+  {
+    "university": "University of Glasgow",
+    "country": "United Kingdom",
+    "department": "Computing Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.gla.ac.uk/schools/computing/staff/",
+    "records": 113,
+    "records_found_but_rejected": 0,
+    "expected_min": 40,
+    "with_title": 113,
+    "with_fields": 83,
+    "with_profile_url": 113,
+    "pages_fetched": 1,
+    "profiles_fetched": 113,
+    "attempts": [
+      {
+        "url": "https://www.gla.ac.uk/schools/computing/staff/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 149
+      }
+    ],
+    "duration_seconds": 88.7,
+    "finished_at": "2026-12-12T13:50:37+00:00"
+  },
+  {
+    "university": "University of Exeter",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://computerscience.exeter.ac.uk/people/academic/",
+    "records": 73,
+    "records_found_but_rejected": 0,
+    "expected_min": 55,
+    "with_title": 71,
+    "with_fields": 5,
+    "with_profile_url": 73,
+    "pages_fetched": 1,
+    "profiles_fetched": 73,
+    "attempts": [
+      {
+        "url": "https://computerscience.exeter.ac.uk/people/academic/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 88
+      }
+    ],
+    "duration_seconds": 52.6,
+    "finished_at": "2026-12-13T07:51:56+00:00"
+  },
+  {
+    "university": "Princeton University",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.princeton.edu/people/faculty",
+    "records": 104,
+    "records_found_but_rejected": 0,
+    "expected_min": 70,
+    "with_title": 82,
+    "with_fields": 87,
+    "with_profile_url": 104,
+    "pages_fetched": 1,
+    "profiles_fetched": 35,
+    "attempts": [
+      {
+        "url": "https://www.cs.princeton.edu/people/faculty",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 105
+      }
+    ],
+    "duration_seconds": 89.9,
+    "finished_at": "2026-12-12T13:52:07+00:00"
+  },
+  {
+    "university": "Stanford University",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.stanford.edu/people/faculty",
+    "records": 93,
+    "records_found_but_rejected": 0,
+    "expected_min": 50,
+    "with_title": 86,
+    "with_fields": 0,
+    "with_profile_url": 93,
+    "pages_fetched": 3,
+    "profiles_fetched": 93,
+    "attempts": [
+      {
+        "url": "https://www.cs.stanford.edu/people/faculty",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 38
+      },
+      {
+        "url": "https://www.cs.stanford.edu/people/faculty?page=1",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 39
+      },
+      {
+        "url": "https://www.cs.stanford.edu/people/faculty?page=2",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 16
+      }
+    ],
+    "duration_seconds": 71.7,
+    "finished_at": "2026-12-11T15:30:39+00:00"
+  },
+  {
+    "university": "Harvard University",
+    "country": "United States",
+    "department": "Computer Science (SEAS)",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://seas.harvard.edu/computer-science/people",
+    "records": 255,
+    "records_found_but_rejected": 0,
+    "expected_min": 40,
+    "with_title": 66,
+    "with_fields": 0,
+    "with_profile_url": 51,
+    "pages_fetched": 15,
+    "profiles_fetched": 51,
+    "attempts": [
+      {
+        "url": "https://seas.harvard.edu/computer-science/people",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 19
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C1",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 19
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C2",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 19
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C3",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C4",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C5",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C6",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C7",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C8",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C9",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C10",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C11",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C12",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C13",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://seas.harvard.edu/computer-science/people?page=%2C14",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 8
+      }
+    ],
+    "duration_seconds": 3716.3,
+    "finished_at": "2026-12-11T16:32:35+00:00"
+  },
+  {
+    "university": "California Institute of Technology",
+    "country": "United States",
+    "department": "Computing + Mathematical Sciences",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cms.caltech.edu/people/faculty",
+    "records": 53,
+    "records_found_but_rejected": 0,
+    "expected_min": 30,
+    "with_title": 48,
+    "with_fields": 0,
+    "with_profile_url": 53,
+    "pages_fetched": 1,
+    "profiles_fetched": 53,
+    "attempts": [
+      {
+        "url": "https://www.cms.caltech.edu/people/faculty",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 0
+      },
+      {
+        "url": "https://www.cms.caltech.edu/people/faculty",
+        "method": "playwright",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 53
+      }
+    ],
+    "duration_seconds": 87.0,
+    "finished_at": "2026-12-11T16:34:02+00:00"
+  },
+  {
+    "university": "University of Chicago",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://cs.uchicago.edu/people/faculty/",
+    "records": 70,
+    "records_found_but_rejected": 0,
+    "expected_min": 40,
+    "with_title": 70,
+    "with_fields": 60,
+    "with_profile_url": 70,
+    "pages_fetched": 1,
+    "profiles_fetched": 70,
+    "attempts": [
+      {
+        "url": "https://cs.uchicago.edu/people/faculty/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 70
+      }
+    ],
+    "duration_seconds": 18195.6,
+    "finished_at": "2026-12-11T21:37:18+00:00"
+  },
+  {
+    "university": "University of Pennsylvania",
+    "country": "United States",
+    "department": "Computer and Information Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cis.upenn.edu/faculty/",
+    "records": 104,
+    "records_found_but_rejected": 0,
+    "expected_min": 60,
+    "with_title": 104,
+    "with_fields": 0,
+    "with_profile_url": 48,
+    "pages_fetched": 1,
+    "profiles_fetched": 45,
+    "attempts": [
+      {
+        "url": "https://www.cis.upenn.edu/faculty/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 0
+      },
+      {
+        "url": "https://www.cis.upenn.edu/faculty/",
+        "method": "playwright",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 104
+      }
+    ],
+    "duration_seconds": 66.7,
+    "finished_at": "2026-12-11T21:38:25+00:00"
+  },
+  {
+    "university": "Cornell University",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.cornell.edu/people/faculty",
+    "records": 132,
+    "records_found_but_rejected": 0,
+    "expected_min": 60,
+    "with_title": 132,
+    "with_fields": 93,
+    "with_profile_url": 101,
+    "pages_fetched": 8,
+    "profiles_fetched": 101,
+    "attempts": [
+      {
+        "url": "https://www.cs.cornell.edu/people/faculty",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 19
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=1",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 17
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=2",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 20
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=3",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 18
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=4",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 18
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=5",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 18
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=6",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 18
+      },
+      {
+        "url": "https://www.cs.cornell.edu/directory?page=7",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 4
+      }
+    ],
+    "duration_seconds": 102.1,
+    "finished_at": "2026-12-11T21:40:07+00:00"
+  },
+  {
+    "university": "University of California, Berkeley",
+    "country": "United States",
+    "department": "Electrical Engineering and Computer Sciences (CS)",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+    "records": 112,
+    "records_found_but_rejected": 0,
+    "expected_min": 80,
+    "with_title": 112,
+    "with_fields": 94,
+    "with_profile_url": 112,
+    "pages_fetched": 1,
+    "profiles_fetched": 18,
+    "attempts": [
+      {
+        "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 112
+      }
+    ],
+    "duration_seconds": 14.4,
+    "finished_at": "2026-12-11T21:40:21+00:00"
+  },
+  {
+    "university": "Yale University",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://engineering.yale.edu/research-and-faculty/faculty-directory",
+    "records": 39,
+    "records_found_but_rejected": 0,
+    "expected_min": 25,
+    "with_title": 39,
+    "with_fields": 0,
+    "with_profile_url": 39,
+    "pages_fetched": 1,
+    "profiles_fetched": 39,
+    "attempts": [
+      {
+        "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory",
+        "method": "playwright",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 39
+      }
+    ],
+    "duration_seconds": 43.8,
+    "finished_at": "2026-12-11T21:41:05+00:00"
+  },
+  {
+    "university": "Johns Hopkins University",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.jhu.edu/faculty/",
+    "records": 64,
+    "records_found_but_rejected": 0,
+    "expected_min": 50,
+    "with_title": 64,
+    "with_fields": 64,
+    "with_profile_url": 64,
+    "pages_fetched": 1,
+    "profiles_fetched": 0,
+    "attempts": [
+      {
+        "url": "https://www.cs.jhu.edu/faculty/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 64
+      }
+    ],
+    "duration_seconds": 1.9,
+    "finished_at": "2026-12-11T21:41:07+00:00"
+  },
+  {
+    "university": "Columbia University",
+    "country": "United States",
+    "department": "Computer Science",
+    "status": "success",
+    "error_code": null,
+    "error": null,
+    "all_error_codes": [],
+    "directory_url_used": "https://www.cs.columbia.edu/people/faculty/",
+    "records": 71,
+    "records_found_but_rejected": 0,
+    "expected_min": 60,
+    "with_title": 71,
+    "with_fields": 60,
+    "with_profile_url": 65,
+    "pages_fetched": 1,
+    "profiles_fetched": 4,
+    "attempts": [
+      {
+        "url": "https://www.cs.columbia.edu/people/faculty/",
+        "method": "static",
+        "ok": true,
+        "http_status": 200,
+        "records_on_page": 71
+      }
+    ],
+    "duration_seconds": 4.9,
+    "finished_at": "2026-12-13T07:52:01+00:00"
+  }
+]
