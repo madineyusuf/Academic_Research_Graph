@@ -43,25 +43,43 @@ def build_university_field_graph(academics):
     return graph
 
 
-def load_sample_data():
-    """Test verisini proje klasörüne göre otomatik bulup yükler."""
+def load_sample_data(data_path=None):
+    """Veri setini JSON dosyasından yükler (önce gerçek normalize veriyi, yoksa örnek veriyi okur)."""
     base_dir = Path(__file__).resolve().parent
-    candidates = [
-        base_dir / "data" / "academics.json",
-        base_dir / "data" / "academics_sample.json",
-        base_dir / "academics_sample.json",
-    ]
-    for path in candidates:
-        if path.exists():
-            with open(path, "r", encoding="utf-8") as file:
-                return json.load(file)
-    raise FileNotFoundError("data/academics_sample.json dosyası bulunamadı.")
+    if data_path is not None:
+        target_path = Path(data_path)
+    else:
+        normalized_path = (
+            base_dir
+            / "academic_expertise"
+            / "data"
+            / "normalized"
+            / "normalized_academics.json"
+        )
+        sample_path = base_dir / "data" / "academics_sample.json"
+        target_path = normalized_path if normalized_path.exists() else sample_path
+
+    if not target_path.exists():
+        raise FileNotFoundError(f"Veri dosyası bulunamadı: {target_path}")
+
+    with target_path.open("r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    if isinstance(data, dict) and "academics" in data:
+        data = data["academics"]
+
+    if not isinstance(data, list) or not data:
+        raise ValueError("Veri dosyası boş veya geçersiz biçimde.")
+
+    return data
 
 
-if __name__ == "__main__":
-    academics_data = load_sample_data()
-    uni_graph = build_university_field_graph(academics_data)
-    print(f"Toplam düğüm sayısı: {len(uni_graph.nodes)}")
-    for node, kind in sorted(uni_graph.node_types.items()):
-        if kind == "university":
-            print(f"{node} -> {uni_graph.neighbors(node)}")
+def clean_fields(academic):
+    """Akademisyenin çalışma alanlarını (combined_fields veya fields) normalize edip tekrarsız küme döndürür."""
+    raw_fields = academic.get("combined_fields") or academic.get("fields") or []
+    cleaned = set()
+    for field in raw_fields:
+        norm = normalize_field(field)
+        if norm:
+            cleaned.add(norm)
+    return cleaned
