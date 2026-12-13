@@ -6,20 +6,54 @@ from graph import Graph
 
 
 def _fields(academic):
-    return {
-        str(field).strip()
-        for field in academic.get("fields", [])
-        if str(field).strip()
-    }
+    """Gerçek veri şemasındaki alan listesini tek bir kümeye dönüştürür.
+
+    Eski örnek kayıtlar ``fields`` kullanırken normalize edilmiş gerçek veri
+    ``combined_fields`` kullanır. Her iki biçimin yanında, yalnızca kaynak
+    alanlarının bulunduğu kayıtlar da desteklenir.
+    """
+    candidates = academic.get("fields")
+    if candidates is None:
+        candidates = academic.get("combined_fields")
+    if candidates is None:
+        candidates = []
+        for source in ("official_profile", "openalex"):
+            source_data = academic.get(source) or {}
+            candidates.extend(source_data.get("fields") or [])
+
+    result = {}
+    for field in candidates:
+        cleaned = str(field).strip()
+        if cleaned:
+            result.setdefault(cleaned.casefold(), cleaned)
+    return set(result.values())
+
+
+def _name(academic):
+    """Kayıttaki akademisyen adını temizler; boş adları yok saymak için kullanılır."""
+    return str(academic.get("name", "")).strip()
+
+
+def _records(academics):
+    """Adı tekrarlanan kayıtları alan birleşimiyle tek akademisyende toplar."""
+    merged = {}
+    for academic in academics:
+        name = _name(academic)
+        if not name:
+            continue
+        key = name.casefold()
+        if key not in merged:
+            merged[key] = {"name": name, "fields": set()}
+        merged[key]["fields"].update(_fields(academic))
+    return [(record["name"], record["fields"]) for record in merged.values()]
 
 
 def build_academic_field_graph(academics):
     """Akademisyen-alan iki parçalı grafını oluşturur."""
     graph = Graph()
-    for academic in academics:
-        name = str(academic["name"]).strip()
+    for name, fields in _records(academics):
         graph.add_node(name, "academic")
-        for field in _fields(academic):
+        for field in fields:
             graph.add_node(field, "field")
             graph.add_edge(name, field)
     return graph
@@ -27,8 +61,8 @@ def build_academic_field_graph(academics):
 
 def jaccard_similarity(first_fields, second_fields):
     """İki alan kümesinin Jaccard benzerliğini döndürür."""
-    first_fields = set(first_fields)
-    second_fields = set(second_fields)
+    first_fields = {str(field).strip().casefold() for field in first_fields if str(field).strip()}
+    second_fields = {str(field).strip().casefold() for field in second_fields if str(field).strip()}
     union = first_fields | second_fields
     return len(first_fields & second_fields) / len(union) if union else 0.0
 
@@ -42,10 +76,7 @@ def build_academic_similarity_graph(
     """
     if weight_mode not in {"jaccard", "common"}:
         raise ValueError("weight_mode 'jaccard' veya 'common' olmalıdır.")
-    records = [
-        (str(academic["name"]).strip(), _fields(academic))
-        for academic in academics
-    ]
+    records = _records(academics)
     graph = Graph()
     for name, _ in records:
         graph.add_node(name, "academic")
@@ -61,8 +92,8 @@ def build_academic_similarity_graph(
 def build_field_graph(academics):
     """Aynı akademisyende birlikte geçen alanların ağırlıklı grafını kurar."""
     graph = Graph()
-    for academic in academics:
-        fields = sorted(_fields(academic))
+    for _, record_fields in _records(academics):
+        fields = sorted(record_fields, key=str.casefold)
         for field in fields:
             graph.add_node(field, "field")
         for first, second in combinations(fields, 2):
@@ -82,9 +113,11 @@ def academics_in_field(academics, field):
 
 def academic_fields(academics, name):
     """Bir akademisyenin çalışma alanlarını döndürür."""
-    for academic in academics:
-        if academic["name"] == name:
-            return sorted(_fields(academic))
+    wanted = name.strip().casefold()
+    merged = dict(_records(academics))
+    for academic_name, fields in merged.items():
+        if academic_name.casefold() == wanted:
+            return sorted(fields, key=str.casefold)
     raise KeyError(f"Akademisyen bulunamadı: {name}")
 
 
@@ -125,11 +158,8 @@ def top_similar_academics(academics, name, limit=5):
 
     selected_fields = _fields(selected)
     scores = [
-        (
-            academic["name"],
-            jaccard_similarity(selected_fields, _fields(academic)),
-        )
-        for academic in records
-        if academic["name"] != name
+        (academic_name, jaccard_similarity(selected_fields, fields))
+        for academic_name, fields in _records(records)
+        if academic_name.casefold() != name.casefold()
     ]
     return sorted(scores, key=lambda item: (-item[1], item[0]))[:limit]

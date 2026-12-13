@@ -37,6 +37,10 @@ class Graph:
             raise KeyError(f"Graf düğümü bulunamadı: {value}")
         return dict(self.adjacency[value])
 
+    def has_node(self, value):
+        """Bir düğümün graf içinde bulunup bulunmadığını döndürür."""
+        return value in self.nodes
+
     def degree(self, value):
         return len(self.neighbors(value))
 
@@ -49,7 +53,7 @@ class Graph:
             current = queue.popleft()
             if current == target:
                 break
-            for neighbor in self.adjacency[current]:
+            for neighbor in sorted(self.adjacency[current], key=str):
                 if neighbor not in previous:
                     previous[neighbor] = current
                     queue.append(neighbor)
@@ -66,12 +70,13 @@ class Graph:
         components = []
         unseen = set(self.nodes)
         while unseen:
-            root = unseen.pop()
+            root = min(unseen, key=str)
+            unseen.remove(root)
             component = {root}
             queue = deque([root])
             while queue:
                 current = queue.popleft()
-                for neighbor in self.adjacency[current]:
+                for neighbor in sorted(self.adjacency[current], key=str):
                     if neighbor in unseen:
                         unseen.remove(neighbor)
                         component.add(neighbor)
