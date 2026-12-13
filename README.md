@@ -75,6 +75,6 @@ Uygulama varsayılan olarak `academic_expertise/data/normalized/normalized_acade
 
 ## Ekip ve Görev Dağılımı
 
-* **1. Geliştirici (Vera):** Çok kaynaklı veri toplama (OpenAlex + resmî üniversite sayfaları), kayıt eşleştirme ve normalizasyon hattı (`academic_expertise/`).
+* **1. Geliştirici (Vera Değerli):** Çok kaynaklı veri toplama (OpenAlex + resmî üniversite sayfaları), kayıt eşleştirme ve normalizasyon hattı (`academic_expertise/`).
 * **2. Geliştirici (Elif Nur Ceyhan):** Temel graf veri yapısı, Akademisyen-Alan / Benzerlik / Alan grafları, BFS en kısa yol ve bileşen analizleri (`graph.py`, `academic_algorithms.py`).
 * **3. Geliştirici (Madina Yusupova):** Üniversite-Alan grafı, üniversite bazlı analizler, danışman önerisi, topluluk tespiti, alan normalizasyonu, performans kıyaslaması, görselleştirme ve CLI/Web arayüzleri (`university_graph.py`, `university_analysis.py`, `field_normalizer.py`, `performance.py`, `visualization.py`, `main.py`, `app.py`).
