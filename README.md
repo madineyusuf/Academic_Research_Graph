@@ -27,6 +27,9 @@ Academic_Research_Graph/
 
 
 
+---
+```
+
 ## Kurulum
 
 1. Depoyu klonlayın ve proje klasörüne girin:
