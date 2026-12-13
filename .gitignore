@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+lib/
+outputs/
+*.code-workspace
+.DS_Store
