@@ -1,0 +1,332 @@
+[
+  {
+    "university": "Middle East Technical University",
+    "openalex_institution_id": "I201799495",
+    "openalex_institution_name": "Middle East Technical University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 160,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Istanbul Technical University",
+    "openalex_institution_id": "I48912391",
+    "openalex_institution_name": "Istanbul Technical University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 167,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Izmir Institute of Technology",
+    "openalex_institution_id": "I120217413",
+    "openalex_institution_name": "Izmir Institute of Technology",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 139,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Boğaziçi University",
+    "openalex_institution_id": "I4405392",
+    "openalex_institution_name": "Boğaziçi University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 187,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Sabancı Üniversitesi",
+    "openalex_institution_id": "I134235054",
+    "openalex_institution_name": "Sabancı Üniversitesi",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 199,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Bilkent University",
+    "openalex_institution_id": "I168864056",
+    "openalex_institution_name": "Bilkent University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 202,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Hacettepe University",
+    "openalex_institution_id": "I66514158",
+    "openalex_institution_name": "Hacettepe University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 40,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "TOBB University of Economics and Technology",
+    "openalex_institution_id": "I13236232",
+    "openalex_institution_name": "TOBB University of Economics and Technology",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 286,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Gebze Technical University",
+    "openalex_institution_id": "I109297418",
+    "openalex_institution_name": "Gebze Technical University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 131,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Yıldız Technical University",
+    "openalex_institution_id": "I4101805",
+    "openalex_institution_name": "Yıldız Technical University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 104,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Dokuz Eylül University",
+    "openalex_institution_id": "I193615760",
+    "openalex_institution_name": "Dokuz Eylül University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 35,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Imperial College London",
+    "openalex_institution_id": "I47508984",
+    "openalex_institution_name": "Imperial College London",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 60,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Oxford",
+    "openalex_institution_id": "I40120149",
+    "openalex_institution_name": "University of Oxford",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 63,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Cambridge",
+    "openalex_institution_id": "I241749",
+    "openalex_institution_name": "University of Cambridge",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 73,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Sheffield",
+    "openalex_institution_id": "I91136226",
+    "openalex_institution_name": "University of Sheffield",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 90,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "King's College London",
+    "openalex_institution_id": "I183935753",
+    "openalex_institution_name": "King's College London",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 85,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Nottingham",
+    "openalex_institution_id": "I142263535",
+    "openalex_institution_name": "University of Nottingham",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 88,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Manchester",
+    "openalex_institution_id": "I28407311",
+    "openalex_institution_name": "University of Manchester",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 68,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Bath",
+    "openalex_institution_id": "I51601045",
+    "openalex_institution_name": "University of Bath",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 94,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of St Andrews",
+    "openalex_institution_id": "I16835326",
+    "openalex_institution_name": "University of St Andrews",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 65,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Glasgow",
+    "openalex_institution_id": "I7882870",
+    "openalex_institution_name": "University of Glasgow",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 76,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Exeter",
+    "openalex_institution_id": "I23923803",
+    "openalex_institution_name": "University of Exeter",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 67,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Princeton University",
+    "openalex_institution_id": "I20089843",
+    "openalex_institution_name": "Princeton University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 133,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Stanford University",
+    "openalex_institution_id": "I97018004",
+    "openalex_institution_name": "Stanford University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 117,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Harvard University",
+    "openalex_institution_id": "I136199984",
+    "openalex_institution_name": "Harvard University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 36,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "California Institute of Technology",
+    "openalex_institution_id": "I122411786",
+    "openalex_institution_name": "California Institute of Technology",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 74,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Chicago",
+    "openalex_institution_id": "I40347166",
+    "openalex_institution_name": "University of Chicago",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 64,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of Pennsylvania",
+    "openalex_institution_id": "I79576946",
+    "openalex_institution_name": "University of Pennsylvania",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 65,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Cornell University",
+    "openalex_institution_id": "I205783295",
+    "openalex_institution_name": "Cornell University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 82,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "University of California, Berkeley",
+    "openalex_institution_id": "I95457486",
+    "openalex_institution_name": "University of California, Berkeley",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 120,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Yale University",
+    "openalex_institution_id": "I32971472",
+    "openalex_institution_name": "Yale University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 47,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Johns Hopkins University",
+    "openalex_institution_id": "I145311948",
+    "openalex_institution_name": "Johns Hopkins University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 54,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  },
+  {
+    "university": "Columbia University",
+    "openalex_institution_id": "I78577930",
+    "openalex_institution_name": "Columbia University",
+    "authors_scanned": 1000,
+    "cs_topic_authors_collected": 63,
+    "pages_scanned": 20,
+    "page_limit": 20,
+    "status": "completed"
+  }
+]

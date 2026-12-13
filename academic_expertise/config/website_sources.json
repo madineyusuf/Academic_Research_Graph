@@ -1,0 +1,467 @@
+[
+  {
+    "university": "Middle East Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://ceng.metu.edu.tr/en/node/17"
+    ],
+    "parser": "metu_faculty_directory",
+    "render": "static",
+    "expected_min": 15,
+    "notes": "Statik HTML. Başlık (h2-h6) blokları: unvan + isim, profil linki ve araştırma alanları. ZIP'teki pilot parser aynen kullanılır."
+  },
+  {
+    "university": "Istanbul Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://bm.itu.edu.tr/en/staff/department-members",
+      "https://research.itu.edu.tr/en/organisations/department-of-computer-engineering/persons/"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 15,
+    "title_filter": "academic",
+    "notes": "bm.itu.edu.tr listesi JavaScript ile yükleniyor (Playwright gerekir). Yedek: İTÜ resmi araştırma portalı (Pure), sayfalı; araştırma görevlileri unvan filtresiyle elenir."
+  },
+  {
+    "university": "Izmir Institute of Technology",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://ceng.iyte.edu.tr/people/"
+    ],
+    "render": "static",
+    "stop_at_heading": [
+      "Retired"
+    ],
+    "title_filter": "academic",
+    "expected_min": 15,
+    "notes": "Statik WordPress sayfası. 'Academic Members' (24 kişi); 'Retired Faculty Members', 'Research Assistants', 'Administrative Staff' bölümleri kesilir. Unvan isimden ayrı satırda; alanlar profil sayfasından.",
+    "parser": "auto",
+    "replaces": "Koç University"
+  },
+  {
+    "university": "Boğaziçi University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://www.cmpe.bogazici.edu.tr/people/faculty"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 15,
+    "stop_at_heading": [
+      "Former"
+    ],
+    "notes": "Statik. Bölümler: Full-time, Emeritus, Adjunct, Part-time, Former. 'Former' bölümünden sonrası alınmaz. Alanlar profil sayfasından zenginleştirilir."
+  },
+  {
+    "university": "Sabancı Üniversitesi",
+    "country": "Turkey",
+    "department": "Computer Science and Engineering",
+    "urls": [
+      "https://cs.sabanciuniv.edu/en/people/faculty"
+    ],
+    "parser": "auto",
+    "render": "playwright",
+    "expected_min": 15,
+    "fields_mode": "remainder",
+    "notes": "Liste JavaScript ile yükleniyor; statik HTML 'No result found' döndürüyor. Playwright gerekir."
+  },
+  {
+    "university": "Bilkent University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://catalog.bilkent.edu.tr/dep/df11.html"
+    ],
+    "parser": "auto",
+    "render": "static",
+    "expected_min": 15,
+    "fields_mode": "remainder",
+    "fields_strip_regex": "^.*?\\b(19|20)\\d{2}\\s*[.,]\\s*",
+    "notes": "Resmi akademik katalog tablosu. 1. sütun isim+unvan, 2. sütun 'Ph.D., ..., 2001. alanlar'. Derece/yıl öneki silinir."
+  },
+  {
+    "university": "Hacettepe University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://cs.hacettepe.edu.tr/_sub_pages/faculty_members.html"
+    ],
+    "parser": "auto",
+    "render": "static",
+    "expected_min": 15,
+    "notes": "Statik. 'Research Areas :' etiketi."
+  },
+  {
+    "university": "TOBB University of Economics and Technology",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
+    ],
+    "render": "static",
+    "stop_at_heading": [
+      "Araştırma Görevlileri"
+    ],
+    "title_filter": "academic",
+    "expected_min": 10,
+    "notes": "Statik. 'Ad Soyad, Prof. Dr.' biçimi (isim <strong> içinde); 'Araştırma Alanları' listesi, ardından 'İş Deneyimi' (alanlara karışmaz). 14 öğretim üyesi. name_selector: araştırma alanı maddeleri ('Oyun Teorisi' gibi) isim sanılmasın diye isimler yalnız kart başlığından (h3) okunur.",
+    "parser": "auto",
+    "replaces": "Istanbul University",
+    "name_selector": "article.user-list__item h3"
+  },
+  {
+    "university": "Gebze Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://www.gtu.edu.tr/en/kategori/98/12/display.aspx"
+    ],
+    "render": "static",
+    "parser": "auto",
+    "stop_at_heading": [
+      "Research Assistants"
+    ],
+    "title_filter": "academic",
+    "expected_min": 8,
+    "replaces": "Ankara University",
+    "notes": "2026-12-12: Ankara'nın sitesi tarayıcı dışı isteklere isim içermeyen 1.7 KB'lık bir sayfa döndürüyor (tarayıcıda 130 KB); erişim engeli olduğu için Gebze ile değiştirildi. GTÜ: statik kartlar, 'Research Areas' etiketi; 9 öğretim üyesi + 1 öğretim görevlisi. 'Research Assistants' ve sonrası kesilir. name_selector: kısa araştırma alanları ('Computational Neuroscience') isim sanılmasın diye isimler yalnız isim alanından okunur.",
+    "name_selector": "span.font-bold.leading-tight"
+  },
+  {
+    "university": "Yıldız Technical University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://ce.yildiz.edu.tr/genel-sayfa/tr/6101bdc16e7d0a23894f3bf2/akademik-personel"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 15,
+    "title_filter": "academic",
+    "notes": "Ana sayfadaki bağlantı adı 'Akademik Personel'; doğrudan sayfa kullanılır (sunucu tarafında üretiliyor, 'Araştırma Alanları' etiketli). '(Bölüm Başkanı)' isimden ayrılır."
+  },
+  {
+    "university": "Dokuz Eylül University",
+    "country": "Turkey",
+    "department": "Computer Engineering",
+    "urls": [
+      "https://ceng.deu.edu.tr/ogretim-uyeleri/"
+    ],
+    "render": "static",
+    "parser": "auto",
+    "stop_at_heading": [
+      "Önceki Öğretim Üyeleri"
+    ],
+    "title_filter": "academic",
+    "fields_mode": "remainder",
+    "fields_strip_regex": "^\\s*(www|\\(.*\\)|Öğr\\. ?Gör\\.?( ?Dr\\.?)?)\\s*$",
+    "name_selector": ".su-row > .su-column:nth-child(2) strong",
+    "expected_min": 12,
+    "notes": "2026-12-13 eklendi (ek üniversite). Statik WordPress sayfası; her öğretim üyesi bir su-row satırı: isim/unvan sütunu, iletişim sütunu, etiketsiz araştırma alanları sütunu. 16 kişi. 'Önceki Öğretim Üyeleri' ve sonrası kesilir. name_selector: iletişim sütunundaki 'Tel:' isim sanılmasın diye isim yalnız 2. sütundan okunur. fields_strip_regex: 'www' linki, parantezli idari görevler ve 'Öğr. Gör.' alan listesinden çıkarılır."
+  },
+  {
+    "university": "Imperial College London",
+    "country": "United Kingdom",
+    "department": "Computing",
+    "urls": [
+      "https://www.imperial.ac.uk/computing/people/academic-staff/"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 50,
+    "notes": "Statik. Sayfada gerçekten 73 akademisyen var; önceki eşik (80) hatalı tahmindi."
+  },
+  {
+    "university": "University of Oxford",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.ox.ac.uk/people/faculty.html"
+    ],
+    "parser": "auto",
+    "render": "static",
+    "expected_min": 50,
+    "notes": "Statik A-Z liste: isim linki + görev unvanı. Alanlar profil sayfasından."
+  },
+  {
+    "university": "University of Cambridge",
+    "country": "United Kingdom",
+    "department": "Computer Science and Technology",
+    "urls": [
+      "https://www.cst.cam.ac.uk/people/directory/faculty"
+    ],
+    "parser": "auto",
+    "render": "static",
+    "expected_min": 40,
+    "notes": "Statik A-Z liste, yalnız isim + profil linki. Unvan/alan profil sayfasından."
+  },
+  {
+    "university": "University of Sheffield",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.sheffield.ac.uk/cs/people/academic"
+    ],
+    "render": "static",
+    "stop_at_heading": [
+      "Emeritus"
+    ],
+    "title_filter": "academic",
+    "expected_min": 50,
+    "notes": "Statik kartlar (88 akademisyen), 'Research interests:' etiketli. 'Emeritus and honorary academics' bölümü kesilir.",
+    "parser": "auto",
+    "replaces": "University College London"
+  },
+  {
+    "university": "King's College London",
+    "country": "United Kingdom",
+    "department": "Informatics",
+    "urls": [
+      "https://www.kcl.ac.uk/informatics/about/people"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 60,
+    "max_pages": 30,
+    "title_filter": "academic",
+    "notes": "Sayfalı (?page=N, ~24 sayfa). Tüm personel listelenir; akademik unvan filtresi uygulanır."
+  },
+  {
+    "university": "University of Nottingham",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.nottingham.ac.uk/computerscience/people/index.aspx"
+    ],
+    "render": "static",
+    "parser": "auto",
+    "stop_at_heading": [
+      "Researchers"
+    ],
+    "title_filter": "academic",
+    "expected_min": 50,
+    "replaces": "Durham University (önceki yedek: Edinburgh)",
+    "notes": "2026-12-12: Durham canlı çalıştırmada HTTP 403 (site güvenlik duvarı) verdi. Nottingham: statik tablo, 'Soyad, Ad' biçimi; bölüm başlıkları tablo satırı (th). 'Researchers' satırından sonrası (araştırmacı, idari, teknik, doktora) kesilir; ek olarak unvan filtresi uygulanır."
+  },
+  {
+    "university": "University of Manchester",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.manchester.ac.uk/about/people/academic-and-research-staff/"
+    ],
+    "parser": "auto",
+    "render": "static",
+    "expected_min": 60,
+    "stop_at_heading": [
+      "Emeritus"
+    ],
+    "notes": "Statik liste. Satırlar tabrowwhite/tabrowgrey sınıflarıyla değiştiği için eski sürüm kadronun yarısını okuyordu; gruplama düzeltildi. 'Name:' etiketli isimler okunur."
+  },
+  {
+    "university": "University of Bath",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.bath.ac.uk/teams/department-of-computer-science-academic-staff/"
+    ],
+    "render": "static",
+    "stop_at_heading": [
+      "Professor Emeritus"
+    ],
+    "expected_min": 40,
+    "notes": "Statik liste: '<a>Dr Ad Soyad</a>, Görev' (60 akademisyen). Profil linkleri Bath araştırma portalına gider.",
+    "parser": "auto",
+    "replaces": "University of Bristol"
+  },
+  {
+    "university": "University of St Andrews",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.st-andrews.ac.uk/computer-science/people/"
+    ],
+    "render": "static",
+    "title_filter": "academic",
+    "require_title": true,
+    "expected_min": 30,
+    "notes": "Statik kartlar; bölümler başlıksız sekmelerde (Academic and research / Honorary / Postgraduate / Professional services). Onursal ve idari unvanlar unvan filtresiyle, unvanı olmayan doktora öğrencileri require_title ile elenir.",
+    "parser": "auto",
+    "replaces": "University of Warwick"
+  },
+  {
+    "university": "University of Glasgow",
+    "country": "United Kingdom",
+    "department": "Computing Science",
+    "urls": [
+      "https://www.gla.ac.uk/schools/computing/staff/"
+    ],
+    "render": "static",
+    "stop_at_heading": [
+      "Tutors"
+    ],
+    "title_filter": "academic",
+    "expected_min": 40,
+    "notes": "Statik liste: '<strong>Soyad</strong>, Dr Ad (Görev)' biçimi 'Ad Soyad' olarak düzeltilir. 'Research & Teaching' bölümünde araştırma personeli de var; unvan filtresiyle elenir. 'Tutors & Demonstrators' ve sonrası kesilir.",
+    "parser": "auto",
+    "replaces": "University of Birmingham"
+  },
+  {
+    "university": "University of Exeter",
+    "country": "United Kingdom",
+    "department": "Computer Science",
+    "urls": [
+      "https://computerscience.exeter.ac.uk/people/academic/"
+    ],
+    "render": "static",
+    "parser": "auto",
+    "title_filter": "academic",
+    "expected_min": 55,
+    "notes": "2026-12-13 eklendi (ek üniversite). Statik profil kartları (92 kişi; postdoc/research fellow filtrelenince ~76). Listede araştırma alanı yok; alanlar profil sayfalarından denenir, bulunamazsa [] kalır. robots.txt 404 (kural yok)."
+  },
+  {
+    "university": "Princeton University",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.princeton.edu/people/faculty"
+    ],
+    "render": "static",
+    "expected_min": 70,
+    "notes": "Statik kartlar (110), unvan + 'Research Areas' etiketi.",
+    "parser": "auto",
+    "replaces": "Massachusetts Institute of Technology"
+  },
+  {
+    "university": "Stanford University",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.stanford.edu/people/faculty"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 50,
+    "max_pages": 10,
+    "notes": "'Load More People' ile ?page=N sayfalama."
+  },
+  {
+    "university": "Harvard University",
+    "country": "United States",
+    "department": "Computer Science (SEAS)",
+    "urls": [
+      "https://seas.harvard.edu/computer-science/people"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 40,
+    "max_pages": 20,
+    "title_filter": "academic",
+    "notes": "284 kişi / 15 sayfa; öğrenci ve idari personel unvan filtresiyle elenir."
+  },
+  {
+    "university": "California Institute of Technology",
+    "country": "United States",
+    "department": "Computing + Mathematical Sciences",
+    "urls": [
+      "https://www.cms.caltech.edu/people/faculty"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 30,
+    "notes": "Statik; üstte öne çıkan kişiler karuseli var, tekrarlar isimle elenir."
+  },
+  {
+    "university": "University of Chicago",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://cs.uchicago.edu/people/faculty/"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 40,
+    "notes": "Statik kart listesi; isim + unvan."
+  },
+  {
+    "university": "University of Pennsylvania",
+    "country": "United States",
+    "department": "Computer and Information Science",
+    "urls": [
+      "https://www.cis.upenn.edu/faculty/"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 60,
+    "notes": "Statik; Primary / Secondary / Emeritus bölümleri."
+  },
+  {
+    "university": "Cornell University",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.cornell.edu/people/faculty"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 60,
+    "max_pages": 12,
+    "notes": "Sayfalı (8 sayfa). 'Research Areas' etiketi."
+  },
+  {
+    "university": "University of California, Berkeley",
+    "country": "United States",
+    "department": "Electrical Engineering and Computer Sciences (CS)",
+    "urls": [
+      "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+    ],
+    "parser": "auto",
+    "render": "static",
+    "expected_min": 80,
+    "notes": "Statik; 'Research Interests' etiketli satırlar."
+  },
+  {
+    "university": "Yale University",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://engineering.yale.edu/research-and-faculty/faculty-directory"
+    ],
+    "parser": "auto",
+    "render": "playwright",
+    "expected_min": 25,
+    "require_text": "Computer Science",
+    "notes": "Yale Engineering fakülte dizini JavaScript ile yükleniyor; yalnızca 'Computer Science' geçen kayıtlar alınır."
+  },
+  {
+    "university": "Johns Hopkins University",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.jhu.edu/faculty/"
+    ],
+    "parser": "auto",
+    "render": "auto",
+    "expected_min": 50,
+    "fields_mode": "remainder",
+    "notes": "Statik kartlar: isim, unvan, araştırma ilgi alanı cümlesi."
+  },
+  {
+    "university": "Columbia University",
+    "country": "United States",
+    "department": "Computer Science",
+    "urls": [
+      "https://www.cs.columbia.edu/people/faculty/"
+    ],
+    "render": "static",
+    "parser": "auto",
+    "title_filter": "academic",
+    "expected_min": 60,
+    "notes": "2026-12-13 eklendi (ek üniversite). Statik liste, 72 öğretim üyesi; isimler 'Soyad, Ad' biçiminde, alanlar 'Interests:' etiketli. Emeritus ayrı sayfada olduğu için kesme gerekmez."
+  }
+]
