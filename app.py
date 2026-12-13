@@ -23,6 +23,7 @@ from field_normalizer import normalize_field
 from performance import benchmark_similarity
 from university_analysis import (
     cross_university_collaborations,
+    detect_research_communities,
     rare_fields,
     recommend_advisors,
     similar_university_pairs,
@@ -161,6 +162,7 @@ def main():
             "Üniversite Analizi",
             "Danışman Önerisi",
             "Performans",
+            "Topluluk Tespiti",
         ],
     )
     st.sidebar.divider()
@@ -360,7 +362,7 @@ def main():
 
     # 6. PERFORMANS
     elif section == "Performans":
-        repeats = st.slider("Tekrar Sayısı", min_value=5, max_value=50, value=15)
+        repeats = st.slider("Tekrar Sayısı", min_value=5, max_value=50, value=5)
         if st.button("Karşılaştırmayı Başlat"):
             stats = benchmark_similarity(academics, repeats=repeats)
             c1, c2, c3 = st.columns(3)
@@ -388,7 +390,38 @@ def main():
                 f"Bulunan benzer çift: {stats['similar_pairs_found']} | "
                 f"Sonuçlar birebir aynı mı: {'Evet' if stats['results_match'] else 'Hayır'}"
             )
+    # 7. TOPLULUK TESPİTİ
+    elif section == "Topluluk Tespiti":
+        st.subheader("Bilimsel Araştırma Toplulukları (Community Detection)")
+        st.caption(
+            "Greedy Modularity algoritması ile ortak çalışma alanlarına sahip akademisyen kümeleri tespit edilir."
+        )
+        min_sim = st.slider("Minimum Benzerlik Eşiği", 0.05, 0.50, 0.15, 0.05)
+        comms = detect_research_communities(academics, min_similarity=min_sim, min_size=3)
 
+        if comms:
+            cross_count = sum(1 for c in comms if c["is_cross_university"])
+            c1, c2 = st.columns(2)
+            c1.metric("Tespit Edilen Topluluk Sayısı", len(comms))
+            c2.metric("Üniversiteler Arası Topluluk", cross_count)
+
+            st.dataframe(
+                [
+                    {
+                        "Topluluk": f"Küme #{c['community_id']}",
+                        "Üye Sayısı": c["size"],
+                        "Üniversite Sayısı": c["university_count"],
+                        "Ülke Sayısı": c["country_count"],
+                        "Öne Çıkan Alanlar": ", ".join(c["top_fields"]),
+                        "Örnek Üyeler": ", ".join(c["sample_members"]),
+                    }
+                    for c in comms
+                ],
+                width="stretch",
+                hide_index=True,
+            )
+        else:
+            st.info("Seçilen eşik değerinde en az 3 üyeli topluluk bulunamadı.")
 
 if __name__ == "__main__":
     main()
