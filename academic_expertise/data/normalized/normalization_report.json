@@ -5,10 +5,10 @@
     "openalex_author_ids_available": 0
   },
   "outputs": {
-    "normalized_records": 5206,
+    "normalized_records": 1268,
     "matched": 536,
-    "website_only": 1872,
-    "openalex_only": 2798,
+    "website_only": 1857,
+    "openalex_only": 2649,
     "ambiguous_not_merged": 0,
     "rejected_weak_name_matches": 1
   },
@@ -67,9 +67,7 @@
       "openalex_only": 45
     },
     "Istanbul Technical University": {
-      "matched": 18,
-      "website_only": 15,
-      "openalex_only": 149
+      "matched": 18
     },
     "Izmir Institute of Technology": {
       "website_only": 4,
@@ -486,276 +484,6 @@
         "name_match": "variant",
         "name_reasons": [
           "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Abdül Halim Zaim",
-      "openalex_name": "Abdül Halim Zaim",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Deniz Turgay Altılar",
-      "openalex_name": "D. Turgay Altılar",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "variant",
-        "name_reasons": [
-          "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Hazım Kemal Ekenel",
-      "openalex_name": "Hazım Kemal Ekenel",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Mehmet Keskinöz",
-      "openalex_name": "Mehmet Keskinöz",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Mustafa Ersel Kamaşak",
-      "openalex_name": "Mustafa E. Kamaşak",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "variant",
-        "name_reasons": [
-          "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Nizamettin Aydın",
-      "openalex_name": "Nizamettin Aydın",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Tolga Ovatman",
-      "openalex_name": "Tolga Ovatman",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Uluğ Bayazıt",
-      "openalex_name": "Uluğ Bayazıt",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Şerif Bahtiyar",
-      "openalex_name": "Şerif Bahtıyar",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Feza Buzluca",
-      "openalex_name": "Feza Buzluca",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Gökhan İnce",
-      "openalex_name": "Gökhan İnce",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Gökhan Seçinti",
-      "openalex_name": "Gökhan Seçinti",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "İlkay Öksüz",
-      "openalex_name": "İlkay Öksüz",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Mehmet Baysan",
-      "openalex_name": "Mehmet Selman Baysan",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "variant",
-        "name_reasons": [
-          "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Yusuf Yaslan",
-      "openalex_name": "Yusuf Yaslan",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Mehmet Tahir Sandıkkaya",
-      "openalex_name": "Mehmet Tahir Sandıkkaya",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Eşref Adalı",
-      "openalex_name": "Eşref Adalı",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
-        ],
-        "same_university": true,
-        "department_compatible": true,
-        "shared_fields": []
-      }
-    },
-    {
-      "status": "matched",
-      "website_name": "Ahmet Hamdi Kayran",
-      "openalex_name": "Ahmet Hamdi Kayran",
-      "university": "Istanbul Technical University",
-      "evidence": {
-        "name_match": "exact",
-        "name_reasons": [
-          "isim belirteçleri birebir aynı"
         ],
         "same_university": true,
         "department_compatible": true,
@@ -8231,6 +7959,276 @@
         "department_compatible": true,
         "shared_fields": []
       }
+    },
+    {
+      "status": "matched",
+      "website_name": "Abdül Halim Zaim",
+      "openalex_name": "Abdül Halim Zaim",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Deniz Turgay Altılar",
+      "openalex_name": "D. Turgay Altılar",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "variant",
+        "name_reasons": [
+          "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Hazım Kemal Ekenel",
+      "openalex_name": "Hazım Kemal Ekenel",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Mehmet Keskinöz",
+      "openalex_name": "Mehmet Keskinöz",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Mustafa Ersel Kamaşak",
+      "openalex_name": "Mustafa E. Kamaşak",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "variant",
+        "name_reasons": [
+          "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Nizamettin Aydın",
+      "openalex_name": "Nizamettin Aydın",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Tolga Ovatman",
+      "openalex_name": "Tolga Ovatman",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Uluğ Bayazıt",
+      "openalex_name": "Uluğ Bayazıt",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Şerif Bahtiyar",
+      "openalex_name": "Şerif Bahtıyar",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Feza Buzluca",
+      "openalex_name": "Feza Buzluca",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Gökhan İnce",
+      "openalex_name": "Gökhan İnce",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Gökhan Seçinti",
+      "openalex_name": "Gökhan Seçinti",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "İlkay Öksüz",
+      "openalex_name": "İlkay Öksüz",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Mehmet Baysan",
+      "openalex_name": "Mehmet Selman Baysan",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "variant",
+        "name_reasons": [
+          "soyadı aynı, ad belirteçleri uyumlu (baş harf/orta ad farkı)"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Yusuf Yaslan",
+      "openalex_name": "Yusuf Yaslan",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Mehmet Tahir Sandıkkaya",
+      "openalex_name": "Mehmet Tahir Sandıkkaya",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Eşref Adalı",
+      "openalex_name": "Eşref Adalı",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
+    },
+    {
+      "status": "matched",
+      "website_name": "Ahmet Hamdi Kayran",
+      "openalex_name": "Ahmet Hamdi Kayran",
+      "university": "Istanbul Technical University",
+      "evidence": {
+        "name_match": "exact",
+        "name_reasons": [
+          "isim belirteçleri birebir aynı"
+        ],
+        "same_university": true,
+        "department_compatible": true,
+        "shared_fields": []
+      }
     }
   ],
   "field_merges": [
@@ -8308,5 +8306,46 @@
   "excluded_not_in_universities_json": {
     "website": 0,
     "openalex": 0
-  }
+  },
+  "manual_patches": [
+    {
+      "date": "2026-12-14T18:01:30",
+      "script": "normalize_itu.py",
+      "university": "Istanbul Technical University",
+      "description": "Veri yeniden toplanmadan İTÜ ham kayıtları projenin normalizasyon koduyla işlendi; yalnız eşleşen akademisyenler çıktıya eklendi (önceki İTÜ kayıtları çıkarıldı).",
+      "website_records": 33,
+      "openalex_records": 167,
+      "added_matched": 18,
+      "not_added_website_only": 15,
+      "not_added_openalex_only": 149,
+      "removed_previous_itu_records": 0,
+      "note": "integrity.no_record_lost tam veri setinin son normalize_academics.py çalıştırmasına aittir; bu yama sonrasında yeniden hesaplanmadı."
+    },
+    {
+      "date": "2026-12-14T18:09:04",
+      "script": "normalize_itu.py",
+      "university": "Istanbul Technical University",
+      "description": "Veri yeniden toplanmadan İTÜ ham kayıtları projenin normalizasyon koduyla işlendi; yalnız eşleşen akademisyenler çıktıya eklendi (önceki İTÜ kayıtları çıkarıldı).",
+      "website_records": 33,
+      "openalex_records": 167,
+      "added_matched": 18,
+      "not_added_website_only": 15,
+      "not_added_openalex_only": 149,
+      "removed_previous_itu_records": 18,
+      "note": "integrity.no_record_lost tam veri setinin son normalize_academics.py çalıştırmasına aittir; bu yama sonrasında yeniden hesaplanmadı."
+    },
+    {
+      "date": "2026-12-14T18:13:17",
+      "script": "normalize_itu.py",
+      "university": "Istanbul Technical University",
+      "description": "Veri yeniden toplanmadan İTÜ ham kayıtları projenin normalizasyon koduyla işlendi; yalnız eşleşen akademisyenler çıktıya eklendi (önceki İTÜ kayıtları çıkarıldı).",
+      "website_records": 33,
+      "openalex_records": 167,
+      "added_matched": 18,
+      "not_added_website_only": 15,
+      "not_added_openalex_only": 149,
+      "removed_previous_itu_records": 18,
+      "note": "integrity.no_record_lost tam veri setinin son normalize_academics.py çalıştırmasına aittir; bu yama sonrasında yeniden hesaplanmadı."
+    }
+  ]
 }
